@@ -22,11 +22,11 @@
 <link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
 <link rel="preload" href="/assets/fonts/GrenzeGotisch-Site.woff" as="font" type="font/woff" crossorigin>
-<link rel="stylesheet" href="/assets/site.b9661d815d.css">
+<link rel="stylesheet" href="/assets/site.6bced8b41e.css">
 <link rel="stylesheet" href="/assets/scenes.e36ffe90dc.css">
 <link rel="stylesheet" href="/assets/request.55162ab120.css">
 <link rel="stylesheet" href="/assets/gw.5e66b05dba.css">
-<link rel="stylesheet" href="/assets/more.393f2834db.css">
+<link rel="stylesheet" href="/assets/more.d5da646483.css">
 <script src="/assets/head.3d74d729cb.js"></script><!-- theme, old-link forwarding, intro flag: runs before the page paints (no defer) -->
 <script type="application/ld+json">
 {
@@ -300,22 +300,84 @@
     <p>The download is 841 MB, for Windows 10 (version 1809 or newer) or Windows 11, 64-bit. The first time you open it, Windows may say "Windows protected your PC": click <b>More info</b>, then <b>Run anyway</b>. <a href="/ghost-writer/help/#install">Why?</a></p>
     </div>
     <div data-os-part="mac">
-    <p>Ghost Writer 7.2.8 for Mac opens with an access key. No key yet? <a href="/ghost-writer/#request" class="ask-request">Request one first</a>: it arrives by email.</p>
-    <p>The download is for Macs with macOS 14 or newer. Ghost Writer isn't registered with Apple, so the first time you open it, macOS asks you to confirm. It takes about a minute:</p>
-    <ol class="ask-steps">
-      <li>Open the download and drag Ghost Writer onto Applications.</li>
-      <li>Open Ghost Writer from Applications. When macOS says "Ghost Writer" Not Opened, click <b>Done</b>.</li>
-      <li>Open <b>System Settings &rsaquo; Privacy &amp; Security</b> and scroll down to Security. Under the message that Ghost Writer was blocked, click <b>Open Anyway</b>.</li>
-      <li>Enter your Mac password, and click <b>Open Anyway</b> if macOS asks once more.</li>
+    <!-- The Mac's walkthrough: each li is one step. Without scripts it reads as one list; site.js shows one step at a time
+         with Back / Next and counts the steps itself, so a step can be removed without touching the script. -->
+    <ol class="ask-walk">
+      <li class="ask-step">
+        <p>Ghost Writer 7.2.8 for Mac opens with an access key. No key yet? <a href="/ghost-writer/#request" class="ask-request">Request one first</a>: it arrives by email.</p>
+        <p>It runs on macOS 14 or newer. Ghost Writer isn't registered with Apple, so the first time, macOS asks you to confirm it. These steps show every click.</p>
+        <p class="ask-group">Get the download</p>
+        <h3 tabindex="-1">Choose your Mac and download</h3>
+        <p><b>Which Mac do I have?</b> Apple menu &rsaquo; About This Mac: "Chip: Apple M&hellip;" means Apple silicon; a "Processor" line that names Intel means Intel.</p>
+        <div class="row ask-mac">
+          <a class="button ask-mac-go" href="https://github.com/getghostwriter/getghostwriter.github.io/releases/download/v7.2.8/Ghost-Writer-7.2.8-mac-apple-silicon.dmg">Download for Apple silicon (403&nbsp;MB,&nbsp;untested)</a>
+          <a class="button ask-mac-go" href="https://github.com/getghostwriter/getghostwriter.github.io/releases/download/v7.2.8/Ghost-Writer-7.2.8-mac-intel.dmg">Download for Intel (419&nbsp;MB)</a>
+        </div>
+        <p class="ask-fine">These steps stay here while it downloads.</p>
+        <p class="ask-fine"><b>The Apple silicon version is untested:</b> it hasn't been tried on a Mac with Apple silicon yet. The Intel version has been tried on an Intel Mac.</p>
+        <p class="ask-fine">Ghost Writer for Mac includes FFmpeg (LGPL 2.1): <a href="https://github.com/getghostwriter/getghostwriter.github.io/releases/download/v7.2.8/Ghost-Writer-7.2.8-mac-ffmpeg-source.tar">FFmpeg source code</a>.</p>
+      </li>
+      <!-- round 1: the signed .dmg; remove when the .dmg is no longer signed (release_mac.py make_dmg) -->
+      <li class="ask-step">
+        <p class="ask-group">First, the download file</p>
+        <h3 tabindex="-1">Open the download</h3>
+        <p>When it finishes, open it from your Downloads folder. If macOS says it was not opened, click <b>Done</b>.</p>
+        <div class="m-alert ask-pic" role="img" aria-label="macOS says the download was not opened: click Done">
+          <span class="m-tile"><span class="m-disk"></span></span>
+          <p class="m-alert-title">&ldquo;Ghost-Writer&hellip;.dmg&rdquo; Not Opened</p>
+          <span class="ask-ui primary">Done<i class="ask-tap"></i></span>
+        </div>
+      </li>
+      <li class="ask-step">
+        <p class="ask-group">First, the download file</p>
+        <h3 tabindex="-1">Allow the download</h3>
+        <p>Open <b>System Settings &rsaquo; Privacy &amp; Security</b> and scroll down to Security. Beside the message that names the download file, click <b>Open Anyway</b>. Enter your Mac password, and if macOS asks once more, click <b>Open Anyway</b>.</p>
+        <div class="m-ps-pic ask-pic"><img src="/assets/screens/mac-privacy-security-dmg.webp" width="950" height="380" alt="System Settings, Privacy &amp; Security, Security: &ldquo;Ghost-Writ&hellip;ilicon.dmg&rdquo; was blocked to protect your Mac, and the Open Anyway button" loading="lazy"><span class="m-ps-hit m-dmg-hit"><i class="ask-tap"></i></span></div>
+        <p class="ask-fine"><b>No Open Anyway button?</b> It shows for about an hour after the download is blocked. Open the download again, then go back to Privacy &amp; Security.</p>
+      </li>
+      <!-- end of round 1 -->
+      <li class="ask-step">
+        <p class="ask-group">Then, the app</p>
+        <h3 tabindex="-1">Drag it into Applications</h3>
+        <p>In the download's window, drag Ghost Writer onto the Applications folder. If the window isn't open, open the download again.</p>
+        <div class="m-dmg ask-pic" role="img" aria-label="The download's window: drag Ghost Writer onto the Applications folder">
+          <p class="m-dmg-head">Ghost Writer</p>
+          <div class="m-dmg-row">
+            <span class="m-dmg-icon"><span class="m-tile"><span class="art ghost-small"></span></span><b>Ghost Writer</b></span>
+            <span class="m-dmg-arrow"></span>
+            <span class="m-dmg-icon"><span class="m-folder"><i class="ask-tap"></i></span><b>Applications</b></span>
+          </div>
+        </div>
+      </li>
+      <li class="ask-step">
+        <p class="ask-group">Then, the app</p>
+        <h3 tabindex="-1">Open Ghost Writer</h3>
+        <p>Open Ghost Writer from your Applications folder. When macOS says &ldquo;Ghost Writer&rdquo; Not Opened, click <b>Done</b>.</p>
+        <div class="m-alert ask-pic" role="img" aria-label="macOS says Ghost Writer was not opened: click Done">
+          <span class="m-tile"><span class="art ghost-small"></span></span>
+          <p class="m-alert-title">&ldquo;Ghost Writer&rdquo; Not Opened</p>
+          <span class="ask-ui primary">Done<i class="ask-tap"></i></span>
+        </div>
+      </li>
+      <li class="ask-step">
+        <p class="ask-group">Then, the app</p>
+        <h3 tabindex="-1">Allow Ghost Writer</h3>
+        <p>In <b>System Settings &rsaquo; Privacy &amp; Security</b>, scroll down to Security. Beside Ghost Writer, click <b>Open Anyway</b>. Enter your Mac password, and if macOS asks once more, click <b>Open Anyway</b>.</p>
+        <div class="m-ps-pic ask-pic"><img src="/assets/screens/mac-privacy-security.webp" width="928" height="340" alt="System Settings, Privacy &amp; Security, Security: &ldquo;Ghost Writer&rdquo; was blocked to protect your Mac, and the Open Anyway button" loading="lazy"><span class="m-ps-hit"><i class="ask-tap"></i></span></div>
+        <p class="ask-fine"><b>No Open Anyway button?</b> It shows for about an hour after Ghost Writer is blocked. Open it again from Applications, then go back to Privacy &amp; Security.</p>
+      </li>
+      <li class="ask-step">
+        <p class="ask-group">Last, the permissions</p>
+        <h3 tabindex="-1">Turn on three switches</h3>
+        <p>Ghost Writer opens and asks for three permissions: <b>Microphone</b>, <b>Accessibility</b> and <b>Input Monitoring</b>. The setup card on Ghost Writer's Home page shows each switch to turn on in <b>System Settings</b>.</p>
+        <p>After that, Ghost Writer opens like any app, and updates install without these steps. <a href="/ghost-writer/help/#install-mac" class="ask-request">All the steps on one page</a></p>
+      </li>
     </ol>
-    <p>After that, Ghost Writer opens like any app, and updates install without these steps. <a href="/ghost-writer/help/#install-mac" class="ask-request">How to install, with pictures</a></p>
-    <p><b>Which Mac do I have?</b> Apple menu &rsaquo; About This Mac: "Chip: Apple M&hellip;" means Apple silicon; a "Processor" line that names Intel means Intel.</p>
-    <div class="row ask-mac">
-      <a class="button ask-mac-go" href="https://github.com/getghostwriter/getghostwriter.github.io/releases/download/v7.2.8/Ghost-Writer-7.2.8-mac-apple-silicon.dmg">Download for Apple silicon (403&nbsp;MB,&nbsp;untested)</a>
-      <a class="button ask-mac-go" href="https://github.com/getghostwriter/getghostwriter.github.io/releases/download/v7.2.8/Ghost-Writer-7.2.8-mac-intel.dmg">Download for Intel (419&nbsp;MB)</a>
+    <div class="ask-walk-nav" hidden>
+      <button class="button secondary" type="button" data-walk="back">Back</button>
+      <p class="ask-walk-count" aria-live="polite"></p>
+      <button class="button" type="button" data-walk="next">Next</button>
     </div>
-    <p class="ask-fine"><b>The Apple silicon version is untested:</b> it hasn't been tried on a Mac with Apple silicon yet. The Intel version has been tried on an Intel Mac.</p>
-    <p class="ask-fine">Ghost Writer for Mac includes FFmpeg (LGPL 2.1): <a href="https://github.com/getghostwriter/getghostwriter.github.io/releases/download/v7.2.8/Ghost-Writer-7.2.8-mac-ffmpeg-source.tar">FFmpeg source code</a>.</p>
     </div>
     </div>
     <div data-app="mh" hidden>
@@ -384,7 +446,7 @@
   </div>
 </dialog>
 
-<script src="/assets/site.0746ec0ec1.js" defer></script>
+<script src="/assets/site.97292b1bcc.js" defer></script>
 <script src="/assets/logo.69c41a8c63.js" defer></script>
 <script src="/assets/stars.e5c827dea4.js" defer></script>
 <script src="/assets/frame.b7f0a42eb2.js" defer></script>
