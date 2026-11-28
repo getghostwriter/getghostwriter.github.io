@@ -44,15 +44,24 @@
         tl.to("#halo", { opacity: 1, duration: 0.5, ease: "power2.out" }, 1.42);
 
         // 4. The name slides out from the middle, letter by letter, the spacing tightening as it lands.
-        // Each line on its own, both from 1.55 s: the stagger is scaled to the line's length so the
-        // middle-to-edge spread stays index.html's 0.1925 s (0.035 x 5.5) and both lines land by 2.35 s;
-        // the slide distance is scaled to the line's size (16 px a letter at 58 px, 6.3 at 22.9 px).
+        // index.html's motion, each line on its own, both from 1.55 s: one spread for all of a line's letters (no
+        // stagger, one gentle ease), so the line's edges only ever move inward; only the fade and the blur go out from
+        // the middle, 1/30 s a step, so each letter appears where the spread already is (2026-11-27: each letter
+        // sliding on its own clock made the edges jump out and back). The spread is scaled to the line's size
+        // (16 px a letter at 58 px, 6.3 at 22.9 px); the step is index.html's, so GHOST is in before "media works".
+        var STEP = 1 / 30;
         [[".w1 .l", 16], [".w2 .l", 6.3]].forEach(function (line) {
-          var n = document.querySelectorAll(line[0]).length, mid = (n - 1) / 2;
+          var mid = (document.querySelectorAll(line[0]).length - 1) / 2;
           tl.fromTo(
             line[0],
-            { opacity: 0, x: function (i) { return (i - mid) * line[1]; }, filter: "blur(6px)" },
-            { opacity: 1, x: 0, filter: "blur(0px)", duration: 0.6, ease: "expo.out", stagger: { each: 0.1925 / mid, from: "center" } },
+            { x: function (i) { return (i - mid) * line[1]; } },
+            { x: 0, duration: 0.8, ease: "power3.out" },
+            1.55
+          );
+          tl.fromTo(
+            line[0],
+            { opacity: 0, filter: "blur(6px)" },
+            { opacity: 1, filter: "blur(0px)", duration: 0.25, ease: "power2.out", stagger: { each: STEP, from: "center" } },
             1.55
           );
         });
