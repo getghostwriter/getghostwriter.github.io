@@ -11,10 +11,10 @@
 <meta property="og:title" content="Ghost Media Hub: a video editor that runs on your own PC">
 <meta property="og:description" content="Ghost Media Hub: a video editor for Windows that runs on your PC. Locked beta for invited testers: it opens only with an access key.">
 <meta property="og:url" content="https://ghostmediaworks.com/media-hub/">
-<meta property="og:image" content="https://ghostmediaworks.com/assets/social-company.43046d2662.png">
+<meta property="og:image" content="https://ghostmediaworks.com/assets/social-company.bc4fed3a75.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Ghost Media Works: Windows apps that work for you.">
+<meta property="og:image:alt" content="Ghost Media Works: apps that work for you.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#040508">
 <link rel="icon" href="/favicon.ico" sizes="any">
@@ -22,7 +22,7 @@
 <link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
 <link rel="preload" href="/assets/fonts/GrenzeGotisch-Site.woff" as="font" type="font/woff" crossorigin>
-<link rel="stylesheet" href="/assets/site.f256f029d5.css">
+<link rel="stylesheet" href="/assets/site.b9661d815d.css">
 <link rel="stylesheet" href="/assets/scenes.e36ffe90dc.css">
 <link rel="stylesheet" href="/assets/request.55162ab120.css">
 <link rel="stylesheet" href="/assets/hub.b75600353e.css">
@@ -368,7 +368,7 @@
       </ul></div>
       <div class="change"><h3 class="change-title">Editing helper</h3><ul>
         <li>Tracks reversed clips from the right frame, and finds round objects like a camera lens more reliably.</li>
-        <li>Recognises planned dissolves after a bake instead of reporting them as uneven motion.</li>
+        <li>Recognizes planned dissolves after a bake instead of reporting them as uneven motion.</li>
         <li>Fewer false warnings: AI slow-motion overlays and clips moved by a ripple delete no longer get flagged.</li>
       </ul></div>
     </div>
@@ -457,7 +457,7 @@
         <ol class="rq-timeline">
           <li><b>Today</b>We read your request ourselves.</li>
           <li><b>Within a few days</b>Your key arrives by email. Check your spam folder if you don't see it.</li>
-          <li><b>Then</b>Download Ghost Writer, enter your key, hold Ctrl+Win and talk.</li>
+          <li><b>Then</b>Download Ghost Writer, enter your key, hold Ctrl+Win (Fn on a Mac) and talk.</li>
         </ol>
       </div>
       </div>
@@ -492,7 +492,7 @@
     <p class="eyebrow">Ghost Writer</p>
     <h2 class="statement" id="closing-title">Your PC is ready to listen.</h2>
     <div class="actions"><a class="button" href="/ghost-writer/#request">Get access</a></div>
-    <p class="fine">Beta &middot; by invitation &middot; Windows 10 and 11</p>
+    <p class="fine">Beta &middot; by invitation &middot; Windows 10 and 11 &middot; macOS 14 or newer</p>
   </div>
 </section>
 <footer class="site-footer">
@@ -525,8 +525,29 @@
   <div class="inside">
     <h2 id="ask-title">Do you have your access key?</h2>
     <div data-app="gw">
+    <div class="ask-os" role="group" aria-label="Download for"><button type="button" data-os="win" aria-pressed="true">Windows</button><button type="button" data-os="mac" aria-pressed="false">Mac</button></div>
+    <div data-os-part="win">
     <p>Ghost Writer 7.2.7 opens with an access key. No key yet? <a href="/ghost-writer/#request" class="ask-request">Request one first</a>: it arrives by email.</p>
     <p>The download is 841 MB, for Windows 10 (version 1809 or newer) or Windows 11, 64-bit. The first time you open it, Windows may say "Windows protected your PC": click <b>More info</b>, then <b>Run anyway</b>. <a href="/ghost-writer/help/#install">Why?</a></p>
+    </div>
+    <div data-os-part="mac">
+    <p>Ghost Writer 7.2.8 for Mac opens with an access key. No key yet? <a href="/ghost-writer/#request" class="ask-request">Request one first</a>: it arrives by email.</p>
+    <p>The download is for Macs with macOS 14 or newer. Ghost Writer isn't registered with Apple, so the first time you open it, macOS asks you to confirm. It takes about a minute:</p>
+    <ol class="ask-steps">
+      <li>Open the download and drag Ghost Writer onto Applications.</li>
+      <li>Open Ghost Writer from Applications. When macOS says "Ghost Writer" Not Opened, click <b>Done</b>.</li>
+      <li>Open <b>System Settings &rsaquo; Privacy &amp; Security</b> and scroll down to Security. Under the message that Ghost Writer was blocked, click <b>Open Anyway</b>.</li>
+      <li>Enter your Mac password, and click <b>Open Anyway</b> if macOS asks once more.</li>
+    </ol>
+    <p>After that, Ghost Writer opens like any app, and updates install without these steps. <a href="/ghost-writer/help/#install-mac" class="ask-request">How to install, with pictures</a></p>
+    <p><b>Which Mac do I have?</b> Apple menu &rsaquo; About This Mac: "Chip: Apple M&hellip;" means Apple silicon; a "Processor" line that names Intel means Intel.</p>
+    <div class="row ask-mac">
+      <a class="button ask-mac-go" href="https://github.com/getghostwriter/getghostwriter.github.io/releases/download/v7.2.8/Ghost-Writer-7.2.8-mac-apple-silicon.dmg">Download for Apple silicon (403&nbsp;MB,&nbsp;untested)</a>
+      <a class="button ask-mac-go" href="https://github.com/getghostwriter/getghostwriter.github.io/releases/download/v7.2.8/Ghost-Writer-7.2.8-mac-intel.dmg">Download for Intel (419&nbsp;MB)</a>
+    </div>
+    <p class="ask-fine"><b>The Apple silicon version is untested:</b> it hasn't been tried on a Mac with Apple silicon yet. The Intel version has been tried on an Intel Mac.</p>
+    <p class="ask-fine">Ghost Writer for Mac includes FFmpeg (LGPL 2.1): <a href="https://github.com/getghostwriter/getghostwriter.github.io/releases/download/v7.2.8/Ghost-Writer-7.2.8-mac-ffmpeg-source.tar">FFmpeg source code</a>.</p>
+    </div>
     </div>
     <div data-app="mh" hidden>
     <p>Ghost Media Hub 0.4.4 is a <b>locked beta</b> for beta testers: it opens only with an access key (one key can open Ghost Writer too). No key yet? <a href="/media-hub/#request" class="ask-request">Request one first</a>: it arrives by email.</p>
@@ -548,7 +569,7 @@
   </div>
 </dialog>
 
-<script src="/assets/site.3b6a2c24ac.js" defer></script>
+<script src="/assets/site.0746ec0ec1.js" defer></script>
 <script src="/assets/logo.69c41a8c63.js" defer></script>
 <script src="/assets/stars.e5c827dea4.js" defer></script>
 <script src="/assets/frame.b7f0a42eb2.js" defer></script>
