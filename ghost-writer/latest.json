@@ -1,20 +1,32 @@
 {
  "app": "ghost-writer",
- "delta": {
-  "from": "7.2.5",
-  "runtime": "a55f8b327dc2f4781a337efe2b75c986d28c52a29c4daee8c4f44ee436b486c9",
-  "sha256": "e09617f44e89e78f971f6ef07baa3d75f4ec68b1cb93c11ce2391d64fdd23596",
-  "size": 17279489,
-  "url": "https://github.com/getghostwriter/getghostwriter.github.io/releases/download/v7.2.7/Ghost-Writer-Update-7.2.7.zip"
- },
  "full": {
-  "sha256": "69dcfa479ca88132d87ae4ea873988443858a8b33dd57e12581148c867f2b327",
-  "size": 881563569,
-  "url": "https://github.com/getghostwriter/getghostwriter.github.io/releases/download/v7.2.7/Ghost-Writer-Setup.exe"
+  "sha256": "700695251e901ec45587b39137cba3bd160a067a227bda723020e91e7443d14b",
+  "size": 881631625,
+  "url": "https://github.com/getghostwriter/getghostwriter.github.io/releases/download/v7.2.8/Ghost-Writer-Setup.exe"
  },
- "issued": 1795383195,
+ "issued": 1795879530,
  "kind": "update-manifest",
- "notes": "Corrections you say out loud, and words that fit the text around them.",
- "signature": "3uOevLjAaejQv2QjnZk2TOL7hkmjLdXo0UHXIY4DHI3b5/EsGovfrQXslBPGGg7N9jpKRK0zfXuS9YnvNDUBAQ==",
- "version": "7.2.7"
+ "mac": {
+  "apple_silicon": {
+   "sha256": "f65f2aa33adf33dcbef31cda6c6fa5b046bdaf5057cbb2c32c6e40d9c950f5a1",
+   "size": 423084042,
+   "url": "https://github.com/getghostwriter/getghostwriter.github.io/releases/download/v7.2.8/Ghost-Writer-7.2.8-mac-apple-silicon.dmg"
+  },
+  "feeds": {
+   "apple-silicon": "https://ghostmediaworks.com/ghost-writer/appcast-mac-apple-silicon.xml",
+   "intel": "https://ghostmediaworks.com/ghost-writer/appcast-mac-intel.xml"
+  },
+  "ffmpeg_source": "https://github.com/getghostwriter/getghostwriter.github.io/releases/download/v7.2.8/Ghost-Writer-7.2.8-mac-ffmpeg-source.tar",
+  "intel": {
+   "sha256": "261897cb7f871cf6bdc03b58e2eb0047e63efb689fbd2039dc3e9e749e388a58",
+   "size": 439740910,
+   "url": "https://github.com/getghostwriter/getghostwriter.github.io/releases/download/v7.2.8/Ghost-Writer-7.2.8-mac-intel.dmg"
+  },
+  "minimum_macos": "14.0",
+  "version": "7.2.8"
+ },
+ "notes": "Ghost Writer for Mac, a sticky note on Home, and a soft sound for commands.",
+ "signature": "sqmlHBa0CCsGsBvlwz39BKvonT+QDJJLuH4cu2gjZnXXCMZ7X+617dZRG/yEQ8ywZNOwPwtrdpI3B+gBxhvAAA==",
+ "version": "7.2.8"
 }
