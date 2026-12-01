@@ -22,7 +22,7 @@
 <link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
 <link rel="preload" href="/assets/fonts/GrenzeGotisch-Site.woff" as="font" type="font/woff" crossorigin>
-<link rel="stylesheet" href="/assets/site.fd1e7912f2.css">
+<link rel="stylesheet" href="/assets/site.5f4785ba43.css">
 <link rel="stylesheet" href="/assets/scenes.e36ffe90dc.css">
 <link rel="stylesheet" href="/assets/request.55162ab120.css">
 <link rel="stylesheet" href="/assets/gw.5e66b05dba.css">
@@ -229,12 +229,22 @@
           <p class="line">Click <a href="https://github.com/getghostwriter/getghostwriter.github.io/releases/latest/download/Ghost-Writer-Setup.exe" data-download="win">Download</a> (841 MB). If your browser says it isn't commonly downloaded, choose Keep.</p>
         </div>
         <div data-way="mac">
-          <!-- "twice" and the round 1 line below: remove both when the .dmg is no longer signed (release_mac.py make_dmg) -->
+          <!-- "twice" (here and in the heads-up) and round 1 below: remove them when the .dmg is no longer signed (release_mac.py make_dmg) -->
           <h2 id="install-mac">Download it, then confirm it twice.</h2>
-          <p class="line">Download for <a href="https://github.com/getghostwriter/getghostwriter.github.io/releases/download/v7.2.8/Ghost-Writer-7.2.8-mac-apple-silicon.dmg" data-download="mac">Apple silicon</a> (403 MB, untested) or <a href="https://github.com/getghostwriter/getghostwriter.github.io/releases/download/v7.2.8/Ghost-Writer-7.2.8-mac-intel.dmg" data-download="mac">Intel</a> (419 MB). The first time, macOS asks you to confirm the download file, then the app.</p>
-          <!-- round 1: the signed .dmg; remove when the .dmg is no longer signed (release_mac.py make_dmg) -->
-          <p class="line"><b>First, the download file.</b> Open it from your Downloads folder. When macOS says it was not opened, click <b>Done</b>. Open <b>System Settings &rsaquo; Privacy &amp; Security</b>, scroll down to Security, click <b>Open Anyway</b> beside the message that names the download file, and enter your Mac password. If macOS asks once more, click <b>Open Anyway</b>.</p>
-          <p class="line"><b>Then, the app.</b> Drag Ghost Writer onto the Applications folder and open it from there. When macOS says &ldquo;Ghost Writer&rdquo; Not Opened, click <b>Done</b>. In Privacy &amp; Security, click <b>Open Anyway</b> beside Ghost Writer and enter your Mac password. If macOS asks once more, click <b>Open Anyway</b>.</p>
+          <p class="line">Download for <a href="https://github.com/getghostwriter/getghostwriter.github.io/releases/download/v7.2.8/Ghost-Writer-7.2.8-mac-apple-silicon.dmg" data-download="mac">Apple silicon</a> (403 MB, untested) or <a href="https://github.com/getghostwriter/getghostwriter.github.io/releases/download/v7.2.8/Ghost-Writer-7.2.8-mac-intel.dmg" data-download="mac">Intel</a> (419 MB).</p>
+          <!-- The download helper's cadence, on one page (owner, 2026-12-01; site/_download-dialog.html): the heads-up, then
+               every click in order, System Settings said plainly each time. -->
+          <p class="ask-key"><b>Good to know first:</b> your Mac blocks Ghost Writer twice the first time, once for the download file and once for the app. Each time, <b>you open System Settings yourself</b> and click <b>Open Anyway</b>. You do it once.</p>
+          <ol class="ask-do">
+            <!-- round 1: the signed .dmg (the first three clicks); remove when the .dmg is no longer signed (release_mac.py make_dmg) -->
+            <li>Open the download from your Downloads folder. Your Mac says it was not opened: click <b>Done</b>. Never Move to Trash.</li>
+            <li><b>Open System Settings yourself</b>, from the Apple menu in the top-left corner of your screen. Your Mac does not take you there.</li>
+            <li>Click <b>Privacy &amp; Security</b> on the left, scroll all the way down to <b>Security</b>, and click <b>Open Anyway</b> beside the download file. Your Mac asks once more: click <b>Open Anyway</b>, then enter your Mac password.</li>
+            <!-- end of round 1 -->
+            <li>Drag Ghost Writer onto the Applications folder and open it from there. Your Mac says &ldquo;Ghost Writer&rdquo; Not Opened: click <b>Done</b> again.</li>
+            <li><b>Open System Settings once more</b>, go to <b>Privacy &amp; Security</b>, scroll down to <b>Security</b>, and click <b>Open Anyway</b> beside Ghost Writer. Your Mac asks once more: click <b>Open Anyway</b>, then enter your Mac password.</li>
+          </ol>
+          <p class="line">You only do this once. After that, Ghost Writer opens like any app.</p>
           <p class="m-fine">Ghost Writer for Mac includes FFmpeg (LGPL 2.1): <a href="https://github.com/getghostwriter/getghostwriter.github.io/releases/download/v7.2.8/Ghost-Writer-7.2.8-mac-ffmpeg-source.tar">FFmpeg source code</a>.</p>
         </div>
       </div>
@@ -249,9 +259,9 @@
         </ul></details>
         <details class="more" data-way="mac"><summary>More</summary><ul>
           <li><b>Why does this happen?</b> Registering an app with Apple needs a paid developer membership. Ghost Writer isn't registered, so the first time, macOS asks you to confirm it yourself. On macOS 15, Control-clicking the app and choosing Open no longer skips this.</li>
-          <li><b>No Open Anyway button?</b> It shows for about an hour after macOS blocks the download file or the app. Open that one again, then go back to Privacy &amp; Security.</li>
+          <li><b>No Open Anyway button?</b> It only shows for about an hour after your Mac blocks the download file or the app. Open that one again, click Done, then go back to Privacy &amp; Security.</li>
           <li><b>Last, the permissions:</b> Ghost Writer asks for three permissions: Microphone, Accessibility and Input Monitoring. The setup card on Ghost Writer's Home page shows each switch to turn on in System Settings.</li>
-          <li>After that, Ghost Writer opens like any app, and updates install without these steps.</li>
+          <li>Updates install without these steps.</li>
           <li><b>Which Mac do I have?</b> Apple menu &rsaquo; About This Mac: "Chip: Apple M&hellip;" means Apple silicon; a "Processor" line that names Intel means Intel.</li>
           <li><b>The Apple silicon version is untested:</b> it hasn't been tried on a Mac with Apple silicon yet. The Intel version has been tried on an Intel Mac.</li>
         </ul></details>
