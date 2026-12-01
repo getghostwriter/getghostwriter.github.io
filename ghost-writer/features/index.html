@@ -22,7 +22,7 @@
 <link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
 <link rel="preload" href="/assets/fonts/GrenzeGotisch-Site.woff" as="font" type="font/woff" crossorigin>
-<link rel="stylesheet" href="/assets/site.4c3518eb80.css">
+<link rel="stylesheet" href="/assets/site.0394845062.css">
 <link rel="stylesheet" href="/assets/scenes.e36ffe90dc.css">
 <link rel="stylesheet" href="/assets/request.55162ab120.css">
 <link rel="stylesheet" href="/assets/gw.5e66b05dba.css">
@@ -1107,6 +1107,89 @@
     <p>Ghost Media Hub 0.4.4 is a <b>locked beta</b> for beta testers: it opens only with an access key (one key can open Ghost Writer too). No key yet? <a href="/media-hub/#request" class="ask-request">Request one first</a>: it arrives by email.</p>
     <p>The download is 929 MB, for Windows 10 and 11 (64-bit). The first time you open it, Windows may say "Windows protected your PC": click <b>More info</b>, then <b>Run anyway</b>.</p>
     </div>
+    <div data-app="mc" data-ask-title="Download Mouse Commander" hidden>
+    <!-- Mouse Commander's walkthrough (data-download="mc"): no access key, one download; the app isn't signed with an
+         Apple account, so macOS blocks it once and the visitor must go to System Settings themselves: steps 4 and 5 (.ask-main)
+         carry that, numbered click by click (owner, 2026-12-01: "Emphasize step 4"). Wording after Apple's own pages (Open
+         Anyway shows for about an hour; asked once more, then the password; saved as an exception, so once per download;
+         Control-click > Open on macOS 13 and 14 only). One li per step, counted by site.js. -->
+    <ol class="ask-walk">
+      <li class="ask-step">
+        <p class="ask-key"><b>Good to know first:</b> your Mac blocks Mouse Commander the first time you open it. To allow it, <b>you open System Settings yourself</b> and click <b>Open Anyway</b>. It takes about a minute and you do it once. These steps show every click.</p>
+        <p class="ask-group">Step 1: get the download</p>
+        <h3 tabindex="-1">Download Mouse Commander</h3>
+        <div class="row ask-mac">
+          <a class="button ask-mac-go" href="https://github.com/getghostwriter/getghostwriter.github.io/releases/download/mouse-commander-v1.0/Mouse-Commander-1.0.dmg">Download for Mac (1.6&nbsp;MB)</a>
+        </div>
+        <p class="ask-fine">Mouse Commander 1.0, for macOS 13 or later, Apple silicon and Intel. Keep this window open: the steps stay here while it downloads.</p>
+      </li>
+      <li class="ask-step">
+        <p class="ask-group">Step 2: install it</p>
+        <h3 tabindex="-1">Drag it into Applications</h3>
+        <p>Open the download from your Downloads folder. In the window that appears, drag Mouse Commander onto the Applications folder.</p>
+        <div class="m-dmg ask-pic" role="img" aria-label="The download's window: drag Mouse Commander onto the Applications folder">
+          <p class="m-dmg-head">Mouse Commander</p>
+          <div class="m-dmg-row">
+            <span class="m-dmg-icon"><span class="m-tile"><img src="/assets/mouse-commander/icon.png" alt="" width="192" height="192"></span><b>Mouse Commander</b></span>
+            <span class="m-dmg-arrow"></span>
+            <span class="m-dmg-icon"><span class="m-folder"><i class="ask-tap"></i></span><b>Applications</b></span>
+          </div>
+        </div>
+      </li>
+      <li class="ask-step">
+        <p class="ask-group">Step 3: your Mac blocks it</p>
+        <h3 tabindex="-1">Open it, then click Done</h3>
+        <p>Open Mouse Commander from your Applications folder. Your Mac says it could not verify the app and does not open it. <b>That is expected.</b> Click <b>Done</b>.</p>
+        <div class="m-alert ask-pic" role="img" aria-label="macOS says Mouse Commander was not opened. Two buttons: Move to Trash and Done. Click Done.">
+          <span class="m-tile"><img src="/assets/mouse-commander/icon.png" alt="" width="192" height="192"></span>
+          <p class="m-alert-title">&ldquo;Mouse Commander&rdquo; Not Opened</p>
+          <span class="m-alert-pair"><span class="ask-ui">Move to Trash</span><span class="ask-ui primary">Done<i class="ask-tap"></i></span></span>
+        </div>
+        <p class="ask-key"><b>Never click Move to Trash.</b> Nothing in this box opens the app: the next step does.</p>
+      </li>
+      <li class="ask-step ask-main">
+        <p class="ask-group">Step 4: the one people miss</p>
+        <h3 tabindex="-1">Open System Settings yourself</h3>
+        <p class="ask-key"><b>Your Mac does not take you there.</b> After you click Done, nothing else happens until you do this.</p>
+        <ol class="ask-do">
+          <li>Click the <b>Apple menu</b> in the top-left corner of your screen, then <b>System Settings</b>.</li>
+          <li>In the list on the left, click <b>Privacy &amp; Security</b>. You may need to scroll down to find it.</li>
+          <li>On the right, scroll <b>all the way down</b> to the part called <b>Security</b>.</li>
+        </ol>
+        <div class="m-settings ask-pic" role="img" aria-label="System Settings: Privacy and Security is chosen in the list on the left; on the right, at the bottom, is the Security part">
+          <ul><li>General</li><li>Appearance</li><li class="on">Privacy &amp; Security<i class="ask-tap"></i></li><li>Desktop &amp; Dock</li></ul>
+          <div><p>Privacy &amp; Security</p><span></span><span></span><span></span><p class="m-settings-go">Scroll down to Security</p></div>
+        </div>
+      </li>
+      <li class="ask-step ask-main">
+        <p class="ask-group">Step 5: allow it</p>
+        <h3 tabindex="-1">Click Open Anyway</h3>
+        <ol class="ask-do">
+          <li>Under Security, find the line that says Mouse Commander was blocked, and click <b>Open Anyway</b>.</li>
+          <li>Your Mac asks once more. Click <b>Open Anyway</b> (on some Macs the button says <b>Open</b>).</li>
+          <li>Enter your <b>Mac password</b>, or use Touch ID.</li>
+        </ol>
+        <div class="m-blocked ask-pic" role="img" aria-label="Privacy and Security, Security: Mouse Commander was blocked to protect your Mac, and the Open Anyway button">
+          <p class="m-blocked-head">Security</p>
+          <div class="m-blocked-row"><p>&ldquo;Mouse Commander&rdquo; was blocked to protect your Mac.</p><span class="ask-ui">Open Anyway<i class="ask-tap"></i></span></div>
+        </div>
+        <p class="ask-fine"><b>No Open Anyway button?</b> It only shows for about an hour after your Mac blocks the app. Open Mouse Commander from Applications again, click Done, then come back here.</p>
+        <p class="ask-fine"><b>On macOS 13 or 14</b> there is a shorter way: in Applications, hold the Control key and click Mouse Commander, choose <b>Open</b>, then click <b>Open</b>.</p>
+      </li>
+      <li class="ask-step">
+        <p class="ask-group">Step 6: one permission</p>
+        <h3 tabindex="-1">Allow Accessibility</h3>
+        <p>Mouse Commander opens and its welcome screen asks for <b>Accessibility</b>, which is how macOS lets an app change scrolling. Click <b>Allow</b>, then switch Mouse Commander on in the list that opens.</p>
+        <p>Your wheel is fixed straight away.</p>
+        <p class="ask-key"><b>You only do this once.</b> From now on Mouse Commander opens like any app. Your Mac asks again only if you download Mouse Commander again, for example a new version.</p>
+      </li>
+    </ol>
+    <div class="ask-walk-nav" hidden>
+      <button class="button secondary" type="button" data-walk="back">Back</button>
+      <p class="ask-walk-count" aria-live="polite"></p>
+      <button class="button" type="button" data-walk="next">Next</button>
+    </div>
+    </div>
     <div class="row">
       <button class="button secondary" type="button" id="ask-later">Not now</button>
       <a class="button" id="ask-go" href="https://github.com/getghostwriter/getghostwriter.github.io/releases/latest/download/Ghost-Writer-Setup.exe">I have a key: download</a>
@@ -1169,7 +1252,7 @@
   </div>
 </dialog>
 
-<script src="/assets/site.97292b1bcc.js" defer></script>
+<script src="/assets/site.63bc09bfee.js" defer></script>
 <script src="/assets/logo.69c41a8c63.js" defer></script>
 <script src="/assets/stars.e5c827dea4.js" defer></script>
 <script src="/assets/frame.b7f0a42eb2.js" defer></script>
