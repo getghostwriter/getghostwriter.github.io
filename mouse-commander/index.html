@@ -1,0 +1,364 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mouse Commander: your mouse wheel&#x27;s own scroll direction on a Mac</title>
+<meta name="description" content="Mouse Commander gives your mouse wheel its own scroll direction on a Mac and leaves your trackpad alone. A small download for macOS 13 or later.">
+<link rel="canonical" href="https://ghostmediaworks.com/mouse-commander/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ghost Media Works">
+<meta property="og:title" content="Mouse Commander: your mouse and your trackpad don&#x27;t have to agree">
+<meta property="og:description" content="Mouse Commander gives your mouse wheel its own scroll direction on a Mac and leaves your trackpad alone. A small download for macOS 13 or later.">
+<meta property="og:url" content="https://ghostmediaworks.com/mouse-commander/">
+<meta property="og:image" content="https://ghostmediaworks.com/assets/social-company.bc4fed3a75.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Ghost Media Works: apps that work for you.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#040508">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/icons/favicon-32.png">
+<link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="preload" href="/assets/fonts/GrenzeGotisch-Site.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="/assets/site.4c3518eb80.css">
+<link rel="stylesheet" href="/assets/scenes.e36ffe90dc.css">
+<link rel="stylesheet" href="/assets/request.55162ab120.css">
+<link rel="stylesheet" href="/assets/mc.836b57dbe4.css">
+<script src="/assets/head.3d74d729cb.js"></script><!-- theme, old-link forwarding, intro flag: runs before the page paints (no defer) -->
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://ghostmediaworks.com/#org",
+   "name": "Ghost Media Works",
+   "alternateName": [
+    "Ghost Media",
+    "GhostMediaWorks"
+   ],
+   "url": "https://ghostmediaworks.com/",
+   "logo": "https://ghostmediaworks.com/assets/icons/icon-512.png",
+   "email": "ghostthepatriot@gmail.com",
+   "founder": {
+    "@id": "https://ghostmediaworks.com/#ghost"
+   },
+   "sameAs": [
+    "https://www.instagram.com/ghost_1krr/"
+   ]
+  },
+  {
+   "@type": "Person",
+   "@id": "https://ghostmediaworks.com/#ghost",
+   "name": "Ghost",
+   "alternateName": [
+    "Ghost 1kRR",
+    "ghost_1krr"
+   ],
+   "jobTitle": "Founder",
+   "sameAs": [
+    "https://www.instagram.com/ghost_1krr/"
+   ]
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://ghostmediaworks.com/#site",
+   "url": "https://ghostmediaworks.com/",
+   "name": "Ghost Media Works",
+   "alternateName": "Ghost Media",
+   "publisher": {
+    "@id": "https://ghostmediaworks.com/#org"
+   }
+  },
+  {
+   "@type": "SoftwareApplication",
+   "name": "Mouse Commander",
+   "url": "https://ghostmediaworks.com/mouse-commander/",
+   "applicationCategory": "UtilitiesApplication",
+   "operatingSystem": "macOS 13 or later",
+   "softwareVersion": "1.0",
+   "fileSize": "1.6 MB",
+   "downloadUrl": "https://github.com/getghostwriter/getghostwriter.github.io/releases/download/mouse-commander-v1.0/Mouse-Commander-1.0.dmg",
+   "description": "Mouse Commander gives your mouse wheel its own scroll direction on a Mac and leaves your trackpad alone. A small download for macOS 13 or later.",
+   "inLanguage": "en",
+   "image": "https://ghostmediaworks.com/assets/mouse-commander/icon.png",
+   "publisher": {
+    "@id": "https://ghostmediaworks.com/#org"
+   }
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap inner">
+    <a class="brand lg" href="/" aria-label="Ghost Media Works home">
+      <span class="lg-press" aria-hidden="true"><span class="lg-sway">
+        <span class="lg-orb"><span class="lg-halo"></span><span class="ghost-art"><span class="ghost"></span><span class="floor"></span></span></span>
+        <span class="lg-col"><span class="lg-w"><span class="lg-l">G</span><span class="lg-l">H</span><span class="lg-l">O</span><span class="lg-l">S</span><span class="lg-l">T</span></span><span class="lg-mw"><span>m</span><span>e</span><span>d</span><span>i</span><span>a</span><span class="lg-sp"></span><span>w</span><span>o</span><span>r</span><span>k</span><span>s</span></span>
+          <span class="lg-spec"><span class="lg-w"><span class="lg-l">G</span><span class="lg-l">H</span><span class="lg-l">O</span><span class="lg-l">S</span><span class="lg-l">T</span></span><span class="lg-mw"><span>m</span><span>e</span><span>d</span><span>i</span><span>a</span><span class="lg-sp"></span><span>w</span><span>o</span><span>r</span><span>k</span><span>s</span></span></span></span>
+      </span></span>
+    </a>
+    <nav class="main-nav" aria-label="Main">
+      <span class="product-switch" role="group" aria-label="Our apps">
+        <a href="/ghost-writer/" data-nav="ghost-writer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21"/></svg>Ghost Writer</a>
+        <a href="/media-hub/" data-nav="media-hub"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M10 9.2v5.6l4.8-2.8z"/></svg>Ghost Media Hub</a>
+        <a href="/mouse-commander/" data-nav="mouse-commander" aria-current="page"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="7" y="3" width="10" height="18" rx="5"/><path d="M12 7v3.5"/></svg>Mouse Commander</a>
+      </span>
+      <a class="nav-plain" href="/about/" data-nav="about">About</a>
+    </nav>
+    <a class="button small header-cta" href="/mouse-commander/#download">Download</a>
+    <button class="theme-button header-theme" id="theme" type="button" data-theme-button aria-label="Theme: dark. Click to change.">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg>
+    </button>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+<!-- Mouse Commander's product page (a Mac app of its own, made outside this project; its download: {{MC_*}}, from
+     dev/packaging/mouse-commander.json). Scene kit pieces used (scenes.css/scenes.js): .scene (data-play on the hero),
+     .stage, .glow + the indigo wash, .window + .star (the drawn window's glass), .cue, .chooser/.chip + data-way, .more.
+     The page's own pieces are in assets/mc.css: the drawn Mouse Commander window (.mc-win, its words are the app's own
+     labels), the two devices that fit or don't (.mc-fit), the install steps (.mc-steps). Shared (site.css): .grid/.card,
+     .ticks, .download-box, .fingerprint, .faq, .closing. No screenshots, no inline script or style. Its download links
+     never carry the download question's mark: that question is Ghost Writer's access key. -->
+
+<section class="scene hero-film mc-hero" data-scene="mc-hero" data-play="1400" aria-labelledby="hero-t">
+  <div class="wrap scene-in">
+    <div class="words">
+      <p class="eyebrow">Mouse Commander</p>
+      <h1 id="hero-t">Mouse and trackpad <em>don't have to agree.</em></h1>
+      <p class="hero-line">macOS gives you one scroll direction for everything. Mouse Commander gives your mouse wheel its own.</p>
+      <div class="hero-actions">
+        <a class="button" href="https://github.com/getghostwriter/getghostwriter.github.io/releases/download/mouse-commander-v1.0/Mouse-Commander-1.0.dmg">Download for Mac</a>
+        <a class="text-link" href="#install">How to install it</a>
+      </div>
+      <p class="hero-fine">Free &middot; Version 1.0 &middot; 1.6 MB &middot; macOS 13 or later &middot; Apple silicon and Intel</p>
+    </div>
+    <div class="stage" data-wash="indigo">
+      <span class="glow" aria-hidden="true"></span>
+      <div class="window mc-win star" role="img" aria-label="A drawn Mouse Commander window with three switches: Roll toward you to scroll down, on. Swap left and right, off. Same distance every click, on.">
+        <div class="body">
+          <div class="mc-head">
+            <img src="/assets/mouse-commander/icon.png" alt="" width="192" height="192">
+            <p><b>Mouse Commander</b><span>Sets how your mouse wheel scrolls. Your trackpad is never changed.</span></p>
+          </div>
+          <p class="mc-status cue" data-at=".08">Working: your mouse wheel is set the way you chose below</p>
+          <ul class="mc-rows">
+            <li class="cue" data-at=".3"><p><b>Roll toward you to scroll down</b><span>Rolling the wheel toward you moves you down the page.</span></p><i class="mc-sw on"></i></li>
+            <li class="cue" data-at=".5"><p><b>Swap left and right</b><span>Turn on if sideways scrolling goes the wrong way.</span></p><i class="mc-sw"></i></li>
+            <li class="cue" data-at=".7"><p><b>Same distance every click</b><span>The page moves the same amount per click, however fast you spin the wheel.</span></p><i class="mc-sw on"></i></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="scene flip mc-problem" id="problem" data-chapter="The problem" data-scene="mc-problem" data-way="pad" aria-labelledby="problem-t">
+  <div class="wrap scene-in">
+    <div class="words">
+      <p class="eyebrow">The problem</p>
+      <h2 id="problem-t">The Mac setting that never fits both.</h2>
+      <p class="line">Set it for the trackpad and your mouse wheel runs backwards. Set it for the mouse and the trackpad is wrong.</p>
+      <div class="chooser" role="group" aria-label="Who the scroll setting is set for">
+        <button type="button" class="chip" aria-pressed="true" data-way="pad">Set for trackpad</button>
+        <button type="button" class="chip" aria-pressed="false" data-way="mouse">Set for mouse</button>
+        <button type="button" class="chip" aria-pressed="false" data-way="mc">Mouse Commander</button>
+      </div>
+      <details class="more"><summary>More</summary><p>Every Mac owner with a mouse ends up picking which one to put up with. Mouse Commander ends the trade-off in about a minute: the wheel scrolls the way your hands expect and the trackpad stays exactly as you like it.</p></details>
+    </div>
+    <div class="stage" data-wash="indigo">
+      <span class="glow" aria-hidden="true"></span>
+      <div class="mc-fit" role="img" aria-label="Two devices share one scroll setting. Set for the trackpad, the mouse wheel runs backwards. Set for the mouse, the trackpad runs backwards. With Mouse Commander, both feel right.">
+        <p class="mc-one"><span>Your Mac's one scroll setting</span>
+          <span class="mc-stack"><b data-for="pad mc">Set for the trackpad</b><b data-for="mouse">Set for the mouse</b></span></p>
+        <div class="mc-dev">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M3 14.5h18M12 14.5V19"/></svg>
+          <b>Trackpad</b>
+          <span class="mc-stack"><em class="ok" data-for="pad mc">Feels right</em><em class="bad" data-for="mouse">Backwards</em></span>
+        </div>
+        <div class="mc-dev">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><rect x="7" y="3" width="10" height="18" rx="5"/><path d="M12 7v3.5"/></svg>
+          <b>Mouse wheel</b>
+          <span class="mc-stack"><em class="bad" data-for="pad">Backwards</em><em class="ok" data-for="mouse mc">Feels right</em></span>
+        </div>
+        <p class="mc-with"><span class="mc-stack"><b data-for="mc">Mouse Commander gives the wheel its own direction</b></span></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="what-it-does" data-chapter="What it does" aria-labelledby="does-t">
+  <div class="wrap">
+    <h2 id="does-t">Small app. Big relief.</h2>
+    <div class="grid">
+      <div class="card"><h3>A direction just for the wheel</h3><p>One switch: roll toward you to scroll down. Your trackpad keeps its own direction, because its gestures pass straight through untouched.</p></div>
+      <div class="card"><h3>Sideways has its own switch</h3><p>If your tilt wheel or side scroll goes the wrong way, swap left and right without touching up and down.</p></div>
+      <div class="card"><h3>Same distance every click</h3><p>Your Mac makes fast spins jump and slow spins crawl. Turn that off and every click of the wheel moves the page the same distance, the way a mouse works on a PC. You choose how far.</p></div>
+      <div class="card"><h3>There when you plug in</h3><p>Connect a USB or Bluetooth mouse and Mouse Commander starts by itself. Nothing sits running in the background waiting.</p></div>
+      <div class="card"><h3>Built to be invisible</h3><p>It does one small thing to each wheel click and nothing else. Switch everything off and it does no work at all. The whole download is under two megabytes.</p></div>
+      <div class="card"><h3>Keeps to itself</h3><p>No account, no sign-up, no internet connection. It only looks at scroll-wheel movement, never your typing or clicks, and nothing leaves your Mac.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="who" data-chapter="Who it's for" aria-labelledby="who-t">
+  <div class="wrap">
+    <h2 id="who-t">Made for you if you use a mouse with a Mac</h2>
+    <ul class="ticks mc-who">
+      <li><b>MacBook plus mouse.</b> You switch between the trackpad on the go and a mouse at your desk.</li>
+      <li><b>Coming from Windows.</b> You want the wheel to behave the way it has for years.</li>
+      <li><b>Gaming and office mice.</b> Any mouse with a real scroll wheel, wired, wireless or Bluetooth.</li>
+      <li><b>Shared Macs.</b> One person's trackpad habit no longer decides everyone's mouse.</li>
+    </ul>
+  </div>
+</section>
+
+<section id="install" data-chapter="Install" aria-labelledby="install-t">
+  <div class="wrap">
+    <h2 id="install-t">Up and running in three steps</h2>
+    <ol class="mc-steps">
+      <li class="card"><h3>Download and drag it to Applications</h3><p>Open the download and drag Mouse Commander onto the Applications folder next to it.</p></li>
+      <li class="card"><h3>Tell your Mac it's okay to open</h3><p>Mouse Commander is free and isn't registered with Apple yet, so the first time you open it your Mac will say it can't verify the app. Click <b>Done</b>, open <b>System Settings</b>, go to <b>Privacy &amp; Security</b>, scroll down and click <b>Open Anyway</b>. Your Mac may ask for your password. You only do this once.</p></li>
+      <li class="card"><h3>Allow one permission</h3><p>The welcome screen asks for Accessibility, which is how macOS lets an app change scrolling. Click <b>Allow</b>, switch Mouse Commander on in the list, and your wheel is fixed straight away.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section id="download" data-chapter="Download" aria-labelledby="download-t">
+  <div class="wrap">
+    <h2 id="download-t">Download Mouse Commander</h2>
+    <div class="card">
+      <div class="download-box">
+        <div class="what"><b>Mouse Commander 1.0</b><span>1.6 MB &middot; macOS 13 or later &middot; Apple silicon and Intel</span></div>
+        <a class="button" href="https://github.com/getghostwriter/getghostwriter.github.io/releases/download/mouse-commander-v1.0/Mouse-Commander-1.0.dmg">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m6 10 6 6 6-6"/><path d="M4 20h16"/></svg>
+          Download for Mac
+        </a>
+      </div>
+      <p class="fingerprint">Your Mac asks you to confirm it the first time: <a href="#install">here's what to click</a>. SHA-256 fingerprint: <code>1d90ab5ddcc80bc1017fbd2bfb8f1cefa6cea95b60861f24ae5800f12e82a963</code></p>
+    </div>
+  </div>
+</section>
+
+<section id="questions" data-chapter="Questions" aria-labelledby="questions-t">
+  <div class="wrap">
+    <h2 id="questions-t">Questions</h2>
+    <div class="faq">
+      <details><summary>What does it cost?</summary><div class="answer"><p>Nothing. No trial, no paid tier, no ads.</p></div></details>
+      <details><summary>Will it change my trackpad?</summary><div class="answer"><p>No. Trackpad scrolling is recognized and left alone. That is the whole point.</p></div></details>
+      <details><summary>Does it work with Apple's Magic Mouse?</summary><div class="answer"><p>The Magic Mouse scrolls by touch, like a trackpad, so Mouse Commander treats it as one and leaves it alone. It is made for mice with a physical scroll wheel.</p></div></details>
+      <details><summary>Why does it need Accessibility access?</summary><div class="answer"><p>That is the permission macOS requires before any app can adjust scrolling. Mouse Commander uses it only for scroll-wheel movement.</p></div></details>
+      <details><summary>Which Macs does it run on?</summary><div class="answer"><p>Any Mac running macOS 13 (Ventura) or later, with Apple silicon or an Intel chip. On macOS 26 and later the window uses Apple's Liquid Glass; on earlier versions it uses a frosted look.</p></div></details>
+      <details><summary>How do I remove it?</summary><div class="answer"><p>Click <b>Turn Off and Quit</b> in its window, then drag Mouse Commander from Applications to the Trash. Your scrolling goes back to how your Mac is set.</p></div></details>
+    </div>
+  </div>
+</section>
+
+<section class="closing" aria-labelledby="closing-title">
+  <div class="wrap">
+    <div class="ghost-art closing-ghost" aria-hidden="true"><span class="ghost"></span><span class="floor"></span></div>
+    <p class="eyebrow">Mouse Commander</p>
+    <h2 class="statement" id="closing-title">Fix your scroll wheel today.</h2>
+    <div class="actions"><a class="button" href="https://github.com/getghostwriter/getghostwriter.github.io/releases/download/mouse-commander-v1.0/Mouse-Commander-1.0.dmg">Download Mouse Commander</a></div>
+    <p class="fine">One small download &middot; one minute of setup &middot; macOS 13 or later</p>
+  </div>
+</section>
+
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-top">
+      <p class="lg lg-still"><span class="visually-hidden">Ghost Media Works</span><span class="lg-press" aria-hidden="true"><span class="lg-sway">
+            <span class="lg-orb"><span class="lg-halo"></span><span class="ghost-art"><span class="ghost"></span><span class="floor"></span></span></span>
+            <span class="lg-col"><span class="lg-w"><span class="lg-l">G</span><span class="lg-l">H</span><span class="lg-l">O</span><span class="lg-l">S</span><span class="lg-l">T</span></span><span class="lg-mw"><span>m</span><span>e</span><span>d</span><span>i</span><span>a</span><span class="lg-sp"></span><span>w</span><span>o</span><span>r</span><span>k</span><span>s</span></span></span>
+          </span></span></p>
+      <a class="button foot-cta" href="/ghost-writer/#request">Get access</a>
+    </div>
+    <nav class="foot-cols" aria-label="Footer">
+      <div class="foot-col"><p class="foot-h">Ghost Writer</p><ul>
+        <li><a href="/ghost-writer/">Overview</a></li><li><a href="/ghost-writer/features/">Features</a></li>
+        <li><a href="/ghost-writer/help/">Install and help</a></li><li><a href="/ghost-writer/changelog/">What's new</a></li>
+        <li><a href="/ghost-writer/#request">Request access</a></li></ul></div>
+      <div class="foot-col"><p class="foot-h">Company</p><ul>
+        <li><a href="/media-hub/">Ghost Media Hub</a></li><li><a href="/mouse-commander/">Mouse Commander</a></li><li><a href="/about/">About</a></li><li><a href="/press/">Press kit</a></li>
+        <li><a href="https://www.instagram.com/ghost_1krr/" rel="noopener">Instagram</a></li></ul></div>
+      <div class="foot-col"><p class="foot-h">Support</p><ul>
+        <li><a href="mailto:ghostthepatriot@gmail.com">ghostthepatriot@gmail.com</a></li><li><a href="https://github.com/getghostwriter/getghostwriter.github.io/issues">Feedback and bugs</a></li></ul></div>
+    </nav>
+    <p class="foot-legal">
+      <span>&copy; 2026 Ghost Media Works</span><a href="/terms.html">Terms of use</a><a href="/privacy.html">Privacy</a><a href="/NOTICES.txt">Open-source notices</a><a href="/about/#accessibility">Accessibility</a>
+      <span>No ads, no analytics scripts or cookies.</span>
+    </p>
+  </div>
+</footer>
+<dialog class="rq" id="request-dialog" aria-labelledby="rq-title">
+  <div class="rq-inside">
+    <button class="rq-close" type="button" aria-label="Close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12"/><path d="M18 6L6 18"/></svg></button>
+    <div class="rq-dots" aria-hidden="true"><i></i><i></i></div>
+    <h2 id="rq-title">Request access</h2>
+    <p class="rq-intro"><span class="rq-stepno">Step 1 of 2.</span> Ghost Writer is in beta, by invitation. We read every request and email you a key, usually within a few days.</p>
+    <div class="rq-slot"><div class="rq-box">
+      <form class="request-form" id="request-form" data-server="https://ghost-writer-access.ghostrepublic.workers.dev" novalidate>
+        <div class="rq-step rq-step1">
+        <label>Your name<input name="name" autocomplete="name" maxlength="80" required aria-describedby="request-result"></label>
+        <label>Your email <span class="hint">Your key is sent here.</span><input name="contact" type="email" autocomplete="email" maxlength="120" required aria-describedby="request-result"></label>
+        <fieldset class="rq-apps"><legend>Which app? <span class="hint">One key can open both.</span></legend>
+          <label class="tick"><input type="checkbox" name="apps" value="gw" checked><span>Ghost Writer</span></label>
+          <label class="tick"><input type="checkbox" name="apps" value="mh"><span>Ghost Media Hub</span></label>
+        </fieldset>
+        <label class="tick"><input type="checkbox" name="us_resident" value="yes" required aria-describedby="request-result"><span>I'm in the United States <span class="hint">The beta is open to people in the US, for now.</span></span></label>
+        </div>
+        <div class="rq-step rq-step2">
+        <p class="rq-only rq-step2-note">Two optional questions. They help us look after the beta.</p>
+        <label>How would you use Ghost Writer? <span class="hint">Optional.</span><textarea name="reason" maxlength="1000"></textarea></label>
+        <label>How did you hear about Ghost Writer? <span class="hint">Optional.</span>
+          <select name="heard">
+            <option value="">Choose one (optional)</option>
+            <option value="reddit">Reddit</option>
+            <option value="youtube">YouTube</option>
+            <option value="friend">A friend</option>
+            <option value="search">Search</option>
+            <option value="producthunt">Product Hunt</option>
+            <option value="hackernews">Hacker News</option>
+            <option value="other">Other</option>
+          </select></label>
+        </div>
+        <div class="trap" aria-hidden="true"><label>Leave this empty<input name="website" tabindex="-1" autocomplete="off"></label></div>
+        <div class="rq-buttons">
+          <button class="button rq-only rq-next" type="button">Continue</button>
+          <button class="button rq-send" type="submit">Request access</button>
+          <button class="button secondary rq-only rq-skip" type="button">Skip and send</button>
+        </div>
+        <p class="result" id="request-result" role="status" aria-live="polite"></p>
+        <p class="small-print">We use your name and email only to review your request, send your key, and tell you about your key or important changes to Ghost Writer. No marketing, never sold. <a href="/privacy.html">Privacy policy</a> &middot; <a href="/terms.html">Terms of use</a></p>
+      </form>
+      <div class="rq-done" hidden tabindex="-1">
+        <svg class="rq-env" viewBox="0 0 120 120" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle class="rq-ring" cx="60" cy="60" r="54"/><g class="rq-letter"><rect x="28" y="40" width="64" height="44" rx="6"/><path d="M28 44l32 22 32-22"/></g><path class="rq-tick" d="M78 30l6 6 12-12" stroke-width="3"/></svg>
+        <h3 class="rq-done-title">You're on the list</h3>
+        <p class="rq-done-for">Request received.</p>
+        <ol class="rq-timeline">
+          <li><b>Today</b>We read your request ourselves.</li>
+          <li><b>Within a few days</b>Your key arrives by email. Check your spam folder if you don't see it.</li>
+          <li><b>Then</b>Download Ghost Writer, enter your key, hold Ctrl+Win (Fn on a Mac) and talk.</li>
+        </ol>
+      </div>
+      </div>
+</div>
+  </div>
+</dialog>
+
+<script src="/assets/site.97292b1bcc.js" defer></script>
+<script src="/assets/logo.69c41a8c63.js" defer></script>
+<script src="/assets/stars.e5c827dea4.js" defer></script>
+<script src="/assets/frame.b7f0a42eb2.js" defer></script>
+<script src="/assets/scenes.9251fdd171.js" defer></script>
+<script src="/assets/motion.9c7dc568f1.js" defer></script>
+<script src="/assets/request.4b66f7353a.js" defer></script>
+
+</body>
+</html>
