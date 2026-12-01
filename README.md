@@ -6,4 +6,8 @@ Apps that work for you.
 
 **Website and download:** https://ghostmediaworks.com/ghost-writer/
 
-This repository holds the Ghost Media Works website and Ghost Writer's releases (the Windows installer, the Mac disk images and the optional Advanced mode download). © 2026 Ghost Media Works.
+**Mouse Commander** gives your mouse wheel its own scroll direction on a Mac and leaves your trackpad alone. For macOS 13 or later.
+
+**Website and download:** https://ghostmediaworks.com/mouse-commander/
+
+This repository holds the Ghost Media Works website and Ghost Writer's releases (the Windows installer, the Mac disk images and the optional Advanced mode download) and Mouse Commander's. © 2026 Ghost Media Works.
