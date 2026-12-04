@@ -10,6 +10,7 @@ SPEECH RECOGNITION AND FORMATTING
 Whisper speech-recognition models (OpenAI) - MIT License
   https://github.com/openai/whisper
   Converted for faster-whisper: base.en, tiny.en and small.en by SYSTRAN (MIT), large-v3-turbo by Mobius Labs (MIT)
+  [small.en: the Most accurate download]
   https://huggingface.co/Systran/faster-whisper-base.en
   https://huggingface.co/Systran/faster-whisper-tiny.en
   https://huggingface.co/Systran/faster-whisper-small.en
@@ -114,7 +115,7 @@ kokoro-onnx model files (thewh1teagle) - MIT License   [natural voice download]
 
 THE APP
 
-Python (Python Software Foundation) - PSF License Agreement, with Tcl/Tk (BSD-style license)
+Python (Python Software Foundation) - PSF License Agreement
   https://www.python.org/
 Pillow - MIT-CMU (HPND) License        https://github.com/python-pillow/Pillow
 NumPy - BSD 3-Clause License           https://numpy.org/
