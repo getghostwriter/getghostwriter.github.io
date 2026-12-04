@@ -22,11 +22,11 @@
 <link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
 <link rel="preload" href="/assets/fonts/GrenzeGotisch-Site.woff" as="font" type="font/woff" crossorigin>
-<link rel="stylesheet" href="/assets/site.5f4785ba43.css">
+<link rel="stylesheet" href="/assets/site.70826b38e4.css">
 <link rel="stylesheet" href="/assets/scenes.e36ffe90dc.css">
 <link rel="stylesheet" href="/assets/request.55162ab120.css">
 <link rel="stylesheet" href="/assets/gw.5e66b05dba.css">
-<link rel="stylesheet" href="/assets/more.1cc0de2af9.css">
+<link rel="stylesheet" href="/assets/more.617c7cfd23.css">
 <script src="/assets/head.3d74d729cb.js"></script><!-- theme, old-link forwarding, intro flag: runs before the page paints (no defer) -->
 <script type="application/ld+json">
 {
@@ -82,15 +82,15 @@
      "name": "What does it cost?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Nothing during the beta. It's by invitation: request access and you get a key. If paid plans come later, we'll tell you first, and you won't be charged unless you choose one. With your key you can use the app on Windows and on a Mac, including Advanced mode on Windows if that computer has a graphics card for it."
+      "text": "Nothing during the beta. It's by invitation: request access and you get a key. If paid plans come later, we'll tell you first, and you won't be charged unless you choose one. With your key you can use the app on Windows and on a Mac, including Advanced mode on Windows if that PC has a graphics card for it."
      }
     },
     {
      "@type": "Question",
-     "name": "What goes online, and what stays on my computer?",
+     "name": "What goes online, and what stays on my PC?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "You choose. Dictation turns your voice into text on your computer and works with Wi-Fi off. If you connect your own AI, what you ask it, and what you let it read, is routed through that company; your dictation only if you turn on Proofread my dictation, and a look-up's search words only if you turn on Look things up online. Your voice never is. Ghost Writer only goes online to check your access key (the key, a scrambled id of your computer and the version), to check for a new version and, if you choose it, to download Advanced mode or another optional extra you choose, move your data to your other PC (Sync) or keep stats in step on your PCs (locked first, so we can't read them unless you also keep your PCs in step), or, while you have it switched on, keep your PCs in step (locked with your key). Privacy policy On a Mac, Ghost Writer checks for updates when it starts and once a day, and the check can't be turned off. The list of updates it asks for tells our website only whether your Mac has Apple silicon or an Intel chip."
+      "text": "You choose. Dictation turns your voice into text on your computer and works with Wi-Fi off. If you connect your own AI, what you ask it, and what you let it read, is routed through that company; your dictation only if you turn on Proofread my dictation, and a look-up's search words unless you turn off Look things up online (it is on when you connect). Your voice never is. Ghost Writer only goes online to check your access key (the key, a scrambled id of your computer and the version), to check for a new version and, if you choose it, to download Advanced mode or another optional extra you choose, move your data to your other PC (Sync) or keep stats in step on your PCs (locked first, so we can't read them unless you also keep your PCs in step), or, while you have it switched on, keep your PCs in step (locked with your key). Privacy policy On a Mac, Ghost Writer checks for updates when it starts and once a day, and the check can't be turned off. The list of updates it asks for tells our website only whether your Mac has Apple silicon or an Intel chip."
      }
     },
     {
@@ -122,7 +122,7 @@
      "name": "Do I need a graphics card?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "No. Standard mode is included, on Windows and on a Mac. With an NVIDIA, AMD or Intel graphics card that has its own memory, you can add Advanced mode from inside the app (Windows only for now)."
+      "text": "No. Standard mode works on any PC with Windows 10 (version 1809 or newer) or Windows 11, using the processor, and on a Mac with macOS 14 or newer. With an NVIDIA, AMD or Intel graphics card that has its own memory, you can add Advanced mode from inside the app (Windows only for now)."
      }
     },
     {
@@ -130,7 +130,7 @@
      "name": "How do I get updates?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Ghost Writer checks for a new version when it starts and once a day. On Windows it offers the update with one click, and you can turn the check off in Settings > General. On a Mac the check stays on: Ghost Writer downloads the update and installs it when you quit, or right away if you click Install and Relaunch . Your dictations, notes, dictionary and settings are kept. See What's new ."
+      "text": "Ghost Writer checks for a new version when it starts and once a day, and offers it with one click (you can turn the check off in Settings > General). On a Mac, the check can't be turned off: Ghost Writer downloads the update automatically and installs it when you quit, or right away if you click Install and Relaunch . Your dictations, notes, dictionary and settings are kept. See What's new ."
      }
     },
     {
@@ -143,10 +143,10 @@
     },
     {
      "@type": "Question",
-     "name": "Which computers does it run on? Other languages?",
+     "name": "Is there a Mac, Linux or phone version? Other languages?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Ghost Writer runs on Windows 10 (version 1809 or newer) or Windows 11, and on a Mac with macOS 14 or newer, Apple silicon (untested so far) or Intel. Some features are Windows only for now: Advanced mode, Read aloud and Talk back, Your AI, the ghost beside selected text, Screen context, Clean up, Smoother hands-free and Move my data. There is no Linux or phone version, and Ghost Writer understands English only, for now."
+      "text": "There is a Mac version, for macOS 14 or newer, with Apple silicon or an Intel chip (untested so far). Some features are Windows only for now: Advanced mode, Read aloud and Talk back, the ghost beside selected text, Screen context, Clean up, Smoother hands-free and Move my data. Voice notes are coming soon for Mac. There is no Linux or phone version, and Ghost Writer understands English only, for now."
      }
     },
     {
@@ -229,23 +229,20 @@
           <p class="line">Click <a href="https://github.com/getghostwriter/getghostwriter.github.io/releases/latest/download/Ghost-Writer-Setup.exe" data-download="win">Download</a> (841 MB). If your browser says it isn't commonly downloaded, choose Keep.</p>
         </div>
         <div data-way="mac">
-          <!-- "twice" (here and in the heads-up) and round 1 below: remove them when the .dmg is no longer signed (release_mac.py make_dmg) -->
-          <h2 id="install-mac">Download it, then confirm it twice.</h2>
-          <p class="line">Download for <a href="https://github.com/getghostwriter/getghostwriter.github.io/releases/download/v7.2.8/Ghost-Writer-7.2.8-mac-apple-silicon.dmg" data-download="mac">Apple silicon</a> (403 MB, untested) or <a href="https://github.com/getghostwriter/getghostwriter.github.io/releases/download/v7.2.8/Ghost-Writer-7.2.8-mac-intel.dmg" data-download="mac">Intel</a> (419 MB).</p>
+          <h2 id="install-mac">Download it, then click Open Anyway.</h2>
+          <p class="line">Download for <a href="https://github.com/getghostwriter/getghostwriter.github.io/releases/download/mac-v7.2.9/Ghost-Writer-7.2.9-mac-apple-silicon.dmg" data-download="mac">Apple silicon</a> (441 MB) or <a href="https://github.com/getghostwriter/getghostwriter.github.io/releases/download/mac-v7.2.9/Ghost-Writer-7.2.9-mac-intel.dmg" data-download="mac">Intel</a> (453 MB, untested).</p>
           <!-- The download helper's cadence, on one page (owner, 2026-12-01; site/_download-dialog.html): the heads-up, then
-               every click in order, System Settings said plainly each time. -->
-          <p class="ask-key"><b>Good to know first:</b> your Mac blocks Ghost Writer twice the first time, once for the download file and once for the app. Each time, <b>you open System Settings yourself</b> and click <b>Open Anyway</b>. You do it once.</p>
+               every click in order, System Settings said plainly. macOS blocks once, the app (the .dmg is not signed,
+               from 7.2.9: release_mac.py make_dmg). -->
+          <p class="ask-key"><b>Good to know first:</b> your Mac blocks Ghost Writer the first time you open it. To allow it, <b>you open System Settings yourself</b> and click <b>Open Anyway</b>. You do it once.</p>
           <ol class="ask-do">
-            <!-- round 1: the signed .dmg (the first three clicks); remove when the .dmg is no longer signed (release_mac.py make_dmg) -->
-            <li>Open the download from your Downloads folder. Your Mac says it was not opened: click <b>Done</b>. Never Move to Trash.</li>
+            <li>Open the download from your Downloads folder, and drag Ghost Writer onto the Applications folder.</li>
+            <li>Open Ghost Writer from Applications. Your Mac says &ldquo;Ghost Writer&rdquo; Not Opened: click <b>Done</b>. Never Move to Trash.</li>
             <li><b>Open System Settings yourself</b>, from the Apple menu in the top-left corner of your screen. Your Mac does not take you there.</li>
-            <li>Click <b>Privacy &amp; Security</b> on the left, scroll all the way down to <b>Security</b>, and click <b>Open Anyway</b> beside the download file. Your Mac asks once more: click <b>Open Anyway</b>, then enter your Mac password.</li>
-            <!-- end of round 1 -->
-            <li>Drag Ghost Writer onto the Applications folder and open it from there. Your Mac says &ldquo;Ghost Writer&rdquo; Not Opened: click <b>Done</b> again.</li>
-            <li><b>Open System Settings once more</b>, go to <b>Privacy &amp; Security</b>, scroll down to <b>Security</b>, and click <b>Open Anyway</b> beside Ghost Writer. Your Mac asks once more: click <b>Open Anyway</b>, then enter your Mac password.</li>
+            <li>Click <b>Privacy &amp; Security</b> on the left, scroll all the way down to <b>Security</b>, and click <b>Open Anyway</b> beside Ghost Writer. Your Mac asks once more: click <b>Open Anyway</b>, then enter your Mac password.</li>
           </ol>
           <p class="line">You only do this once. After that, Ghost Writer opens like any app.</p>
-          <p class="m-fine">Ghost Writer for Mac includes FFmpeg (LGPL 2.1): <a href="https://github.com/getghostwriter/getghostwriter.github.io/releases/download/v7.2.8/Ghost-Writer-7.2.8-mac-ffmpeg-source.tar">FFmpeg source code</a>.</p>
+          <p class="m-fine">Ghost Writer for Mac includes FFmpeg (LGPL 2.1): <a href="https://github.com/getghostwriter/getghostwriter.github.io/releases/download/mac-v7.2.9/Ghost-Writer-7.2.9-mac-ffmpeg-source.tar">FFmpeg source code</a>.</p>
         </div>
       </div>
       <div class="chooser" role="group" aria-label="Your computer">
@@ -259,11 +256,11 @@
         </ul></details>
         <details class="more" data-way="mac"><summary>More</summary><ul>
           <li><b>Why does this happen?</b> Registering an app with Apple needs a paid developer membership. Ghost Writer isn't registered, so the first time, macOS asks you to confirm it yourself. On macOS 15, Control-clicking the app and choosing Open no longer skips this.</li>
-          <li><b>No Open Anyway button?</b> It only shows for about an hour after your Mac blocks the download file or the app. Open that one again, click Done, then go back to Privacy &amp; Security.</li>
+          <li><b>No Open Anyway button?</b> It only shows for about an hour after your Mac blocks Ghost Writer. Open it again from Applications, click Done, then go back to Privacy &amp; Security.</li>
           <li><b>Last, the permissions:</b> Ghost Writer asks for three permissions: Microphone, Accessibility and Input Monitoring. The setup card on Ghost Writer's Home page shows each switch to turn on in System Settings.</li>
           <li>Updates install without these steps.</li>
           <li><b>Which Mac do I have?</b> Apple menu &rsaquo; About This Mac: "Chip: Apple M&hellip;" means Apple silicon; a "Processor" line that names Intel means Intel.</li>
-          <li><b>The Apple silicon version is untested:</b> it hasn't been tried on a Mac with Apple silicon yet. The Intel version has been tried on an Intel Mac.</li>
+          <li><b>The Intel version is untested:</b> it hasn't been tried on an Intel Mac yet. The Apple silicon version has been tried on a Mac with Apple silicon.</li>
         </ul></details>
       </div>
     </div>
@@ -289,39 +286,26 @@
       </div>
       <!-- The Mac's Step 1: drawn, except Privacy & Security, the one macOS screen that can be captured (macOS keeps its
            security messages out of screenshots); the password box is drawn without words, since its words weren't seen.
-           The download file's round first, then the app's (its timing: more.css .m-drag follows the drag's data-at). -->
+           The download's window, the app's "Not Opened" box, then Privacy & Security (the drag's timing: more.css .m-drag
+           follows its data-at). -->
       <div class="m-swap m-mac" data-way="mac">
-        <!-- round 1: the signed .dmg; remove when the .dmg is no longer signed (release_mac.py make_dmg) -->
-        <div class="m-alert cue" data-until=".14" role="img" aria-label="macOS says the download was not opened: click Done">
-          <span class="m-tile"><span class="m-disk"></span></span>
-          <p class="m-alert-title">&ldquo;Ghost-Writer&hellip;.dmg&rdquo; Not Opened</p>
-          <span class="ui-btn primary">Done<i class="tap" data-at=".06" data-until=".13"></i></span>
-        </div>
-        <div class="m-ps cue" data-at=".16" data-until=".4">
-          <div class="m-ps-pic"><img src="/assets/screens/mac-privacy-security-dmg.webp" alt="System Settings, Privacy &amp; Security, Security: &ldquo;Ghost-Writ&hellip;ilicon.dmg&rdquo; was blocked to protect your Mac, and the Open Anyway button" loading="lazy" width="950" height="380"><span class="m-ps-hit m-dmg-hit"><i class="tap" data-at=".22" data-until=".38"></i></span></div>
-          <div class="m-pw cue" data-at=".3" role="img" aria-label="Then your Mac password">
-            <span class="m-pw-bar"></span><span class="m-pw-bar m-short"></span>
-            <span class="m-pw-field">&bull;&bull;&bull;&bull;&bull;&bull;&bull;&bull;</span>
-          </div>
-        </div>
-        <!-- end of round 1 -->
-        <div class="m-dmg cue" data-at=".42" data-until=".58" role="img" aria-label="The download's window: Ghost Writer dragged onto the Applications folder">
+        <div class="m-dmg cue" data-until=".3" role="img" aria-label="The download's window: Ghost Writer dragged onto the Applications folder">
           <p class="m-dmg-head">Ghost Writer</p>
           <div class="m-dmg-row">
             <span class="m-dmg-icon"><span class="m-tile"><span class="art ghost-small"></span></span><b>Ghost Writer</b></span>
             <span class="m-dmg-arrow"></span>
-            <span class="m-dmg-icon"><span class="m-folder"><i class="tap" data-at=".53"></i></span><b>Applications</b></span>
-            <span class="m-drag"><span class="m-dmg-icon"><span class="m-tile"><span class="art ghost-small"></span><i class="tap" data-at=".43" data-until=".54"></i></span><b>Ghost Writer</b></span></span>
+            <span class="m-dmg-icon"><span class="m-folder"><i class="tap" data-at=".2"></i></span><b>Applications</b></span>
+            <span class="m-drag"><span class="m-dmg-icon"><span class="m-tile"><span class="art ghost-small"></span><i class="tap" data-at=".05" data-until=".22"></i></span><b>Ghost Writer</b></span></span>
           </div>
         </div>
-        <div class="m-alert cue" data-at=".6" data-until=".74" role="img" aria-label="macOS says Ghost Writer was not opened: click Done">
+        <div class="m-alert cue" data-at=".32" data-until=".54" role="img" aria-label="macOS says Ghost Writer was not opened: click Done">
           <span class="m-tile"><span class="art ghost-small"></span></span>
           <p class="m-alert-title">&ldquo;Ghost Writer&rdquo; Not Opened</p>
-          <span class="ui-btn primary">Done<i class="tap" data-at=".66" data-until=".73"></i></span>
+          <span class="ui-btn primary">Done<i class="tap" data-at=".42" data-until=".53"></i></span>
         </div>
-        <div class="m-ps cue" data-at=".76">
-          <div class="m-ps-pic"><img src="/assets/screens/mac-privacy-security.webp" alt="System Settings, Privacy &amp; Security, Security: &ldquo;Ghost Writer&rdquo; was blocked to protect your Mac, and the Open Anyway button" loading="lazy" width="928" height="340"><span class="m-ps-hit"><i class="tap" data-at=".82"></i></span></div>
-          <div class="m-pw cue" data-at=".9" role="img" aria-label="Then your Mac password">
+        <div class="m-ps cue" data-at=".56">
+          <div class="m-ps-pic"><img src="/assets/screens/mac-privacy-security.webp" alt="System Settings, Privacy &amp; Security, Security: &ldquo;Ghost Writer&rdquo; was blocked to protect your Mac, and the Open Anyway button" loading="lazy" width="928" height="340"><span class="m-ps-hit"><i class="tap" data-at=".66"></i></span></div>
+          <div class="m-pw cue" data-at=".82" role="img" aria-label="Then your Mac password">
             <span class="m-pw-bar"></span><span class="m-pw-bar m-short"></span>
             <span class="m-pw-field">&bull;&bull;&bull;&bull;&bull;&bull;&bull;&bull;</span>
           </div>
@@ -431,7 +415,7 @@
     <h2 id="req-title">What you need</h2>
     <div class="grid cue" data-at=".1">
       <div class="card"><h3>Windows 10 (version 1809 or newer) or Windows 11, 64-bit</h3><p>A 841 MB download and about 1.5 GB of space once installed. No administrator rights needed. Speech accuracy in Settings (Light, Balanced, Most accurate) suits slower or faster PCs.</p></div>
-      <div class="card"><h3>A Mac with macOS 14 or newer</h3><p>A 403 MB download for Apple silicon (untested) or 419 MB for Intel. The first time, Ghost Writer asks for the microphone, Accessibility and Input Monitoring. Advanced mode is Windows only for now.</p></div>
+      <div class="card"><h3>A Mac with macOS 14 or newer</h3><p>A 441 MB download for Apple silicon or 453 MB for Intel (untested). The first time, Ghost Writer asks for the microphone, Accessibility and Input Monitoring. Advanced mode is Windows only for now.</p></div>
       <div class="card"><h3>A microphone, and English</h3><p>Ghost Writer understands English only, for now. Any microphone: built-in, headset or USB. Windows must let desktop apps use the microphone (Settings &gt; Privacy &amp; security &gt; Microphone).</p></div>
       <div class="card"><h3>For Advanced (optional, Windows only for now)</h3><p>An NVIDIA, AMD or Intel graphics card with its own memory: 4 GB or more for the bigger speech model, 6 GB or more for the AI too. A one-time download from inside the app: 4.8 GB (NVIDIA) or 3.3 GB (AMD and Intel).</p></div>
     </div>
@@ -450,15 +434,15 @@
   <div class="wrap">
     <h2 id="faq-title">Questions</h2>
     <div class="faq cue" data-at=".1">
-      <details><summary>What does it cost?</summary><div class="answer"><p>Nothing during the beta. It's by invitation: <a href="/ghost-writer/#request">request access</a> and you get a key. If paid plans come later, we'll tell you first, and you won't be charged unless you choose one. With your key you can use the app on Windows and on a Mac, including Advanced mode on Windows if that computer has a graphics card for it.</p></div></details>
-      <details><summary>What goes online, and what stays on my computer?</summary><div class="answer"><p>You choose. Dictation turns your voice into text on your computer and works with Wi-Fi off. If you connect your own AI, what you ask it, and what you let it read, is routed through that company; your dictation only if you turn on Proofread my dictation, and a look-up's search words only if you turn on Look things up online. Your voice never is.</p><p>Ghost Writer only goes online to check your access key (the key, a scrambled id of your computer and the version), to check for a new version and, if you choose it, to download Advanced mode or another optional extra you choose, move your data to your other PC (Sync) or keep stats in step on your PCs (locked first, so we can't read them unless you also keep your PCs in step), or, while you have it switched on, keep your PCs in step (locked with your key). <a href="/privacy.html">Privacy policy</a></p><p>On a Mac, Ghost Writer checks for updates when it starts and once a day, and the check can't be turned off. The list of updates it asks for tells our website only whether your Mac has Apple silicon or an Intel chip.</p></div></details>
+      <details><summary>What does it cost?</summary><div class="answer"><p>Nothing during the beta. It's by invitation: <a href="/ghost-writer/#request">request access</a> and you get a key. If paid plans come later, we'll tell you first, and you won't be charged unless you choose one. With your key you can use the app on Windows and on a Mac, including Advanced mode on Windows if that PC has a graphics card for it.</p></div></details>
+      <details><summary>What goes online, and what stays on my PC?</summary><div class="answer"><p>You choose. Dictation turns your voice into text on your computer and works with Wi-Fi off. If you connect your own AI, what you ask it, and what you let it read, is routed through that company; your dictation only if you turn on Proofread my dictation, and a look-up's search words unless you turn off Look things up online (it is on when you connect). Your voice never is.</p><p>Ghost Writer only goes online to check your access key (the key, a scrambled id of your computer and the version), to check for a new version and, if you choose it, to download Advanced mode or another optional extra you choose, move your data to your other PC (Sync) or keep stats in step on your PCs (locked first, so we can't read them unless you also keep your PCs in step), or, while you have it switched on, keep your PCs in step (locked with your key). <a href="/privacy.html">Privacy policy</a></p><p>On a Mac, Ghost Writer checks for updates when it starts and once a day, and the check can't be turned off. The list of updates it asks for tells our website only whether your Mac has Apple silicon or an Intel chip.</p></div></details>
       <details><summary>How do I get an access key?</summary><div class="answer"><p>Fill in the <a href="/ghost-writer/#request">request form</a>. We read every request, and your key arrives by email, usually within a few days. Check your spam folder too. Download Ghost Writer, open it and enter the key.</p></div></details>
       <details><summary>Can I use my key on more than one computer?</summary><div class="answer"><p>Yes, on up to 2 computers, PCs or Macs. Don't share it. To use a different key: Settings &gt; General &gt; Access key &gt; Change key.</p></div></details>
       <details><summary>Which apps does it work in?</summary><div class="answer"><p>Almost anywhere you can type: email, Word and Google Docs, chat apps, your browser, code editors and more. It's built never to type into or read password boxes.</p></div></details>
-      <details><summary>Do I need a graphics card?</summary><div class="answer"><p>No. Standard mode is included, on Windows and on a Mac. With an NVIDIA, AMD or Intel graphics card that has its own memory, you can add Advanced mode from inside the app (Windows only for now).</p></div></details>
-      <details><summary>How do I get updates?</summary><div class="answer"><p>Ghost Writer checks for a new version when it starts and once a day. On Windows it offers the update with one click, and you can turn the check off in Settings &gt; General. On a Mac the check stays on: Ghost Writer downloads the update and installs it when you quit, or right away if you click <b>Install and Relaunch</b>. Your dictations, notes, dictionary and settings are kept. See <a href="/ghost-writer/changelog/">What's new</a>.</p></div></details>
+      <details><summary>Do I need a graphics card?</summary><div class="answer"><p>No. Standard mode works on any PC with Windows 10 (version 1809 or newer) or Windows 11, using the processor, and on a Mac with macOS 14 or newer. With an NVIDIA, AMD or Intel graphics card that has its own memory, you can add Advanced mode from inside the app (Windows only for now).</p></div></details>
+      <details><summary>How do I get updates?</summary><div class="answer"><p>Ghost Writer checks for a new version when it starts and once a day, and offers it with one click (you can turn the check off in Settings &gt; General). On a Mac, the check can't be turned off: Ghost Writer downloads the update automatically and installs it when you quit, or right away if you click <b>Install and Relaunch</b>. Your dictations, notes, dictionary and settings are kept. See <a href="/ghost-writer/changelog/">What's new</a>.</p></div></details>
       <details><summary>How do I uninstall it?</summary><div class="answer"><p>Open Windows <b>Settings</b>, then <b>Apps</b>, then <b>Installed apps</b> (on Windows 10: <b>Apps &amp; features</b>). Find Ghost Writer and choose <b>Uninstall</b>. It asks whether to also delete your saved dictations, notes, dictionary and settings.</p><p>On a Mac, quit Ghost Writer and move it from Applications to the Trash. Your saved dictations, notes, dictionary and settings stay in ~/Library/Application Support/Ghost Writer, and your access key in your Mac's Keychain, until you delete them.</p></div></details>
-      <details><summary>Which computers does it run on? Other languages?</summary><div class="answer"><p>Ghost Writer runs on Windows 10 (version 1809 or newer) or Windows 11, and on a Mac with macOS 14 or newer, Apple silicon (untested so far) or Intel. Some features are Windows only for now: Advanced mode, Read aloud and Talk back, Your AI, the ghost beside selected text, Screen context, Clean up, Smoother hands-free and Move my data. There is no Linux or phone version, and Ghost Writer understands English only, for now.</p></div></details>
+      <details><summary>Is there a Mac, Linux or phone version? Other languages?</summary><div class="answer"><p>There is a Mac version, for macOS 14 or newer, with Apple silicon or an Intel chip (untested so far). Some features are Windows only for now: Advanced mode, Read aloud and Talk back, the ghost beside selected text, Screen context, Clean up, Smoother hands-free and Move my data. Voice notes are coming soon for Mac. There is no Linux or phone version, and Ghost Writer understands English only, for now.</p></div></details>
       <details><summary>I found a bug, or I have an idea. Where do I tell you?</summary><div class="answer"><p>On the <a href="https://github.com/getghostwriter/getghostwriter.github.io/issues">feedback page</a>, or by email at <a href="mailto:ghostthepatriot@gmail.com">ghostthepatriot@gmail.com</a>. Tell us what you were doing and what happened, but please never include anything private you dictated.</p></div></details>
     </div>
   </div>
@@ -516,38 +500,50 @@
          with Back / Next and counts the steps itself, so a step can be removed without touching the script.
          The cadence is Mouse Commander's (owner, 2026-12-01: "we need cadence of steps just like this"): a heads-up
          before the download, the blocked box (Done, never Move to Trash), then System Settings and Open Anyway as
-         their own numbered, lit steps (.ask-main), and "you only do this once" last. Ghost Writer is blocked twice (the
-         signed .dmg, then the app), so that pair of steps comes twice. The "Step N" labels are typed: renumber them when
-         a step goes (round 1 below). -->
+         their own numbered, lit steps (.ask-main), and "you only do this once" last. macOS blocks Ghost Writer once, the
+         app itself (the .dmg is not signed, from 7.2.9: release_mac.py make_dmg). The "Step N" labels are typed:
+         renumber them when a step goes. -->
     <ol class="ask-walk">
       <li class="ask-step">
-        <p class="ask-key"><b>Good to know first:</b> your Mac blocks Ghost Writer twice the first time, once for the download file and once for the app. Each time, <b>you open System Settings yourself</b> and click <b>Open Anyway</b>. It takes a few minutes and you do it once. These steps show every click.</p>
-        <p>Ghost Writer 7.2.8 for Mac opens with an access key. No key yet? <a href="/ghost-writer/#request" class="ask-request">Request one first</a>: it arrives by email.</p>
+        <p class="ask-key"><b>Good to know first:</b> your Mac blocks Ghost Writer the first time you open it. To allow it, <b>you open System Settings yourself</b> and click <b>Open Anyway</b>. It takes about a minute and you do it once. These steps show every click.</p>
+        <p>Ghost Writer 7.2.9 for Mac opens with an access key. No key yet? <a href="/ghost-writer/#request" class="ask-request">Request one first</a>: it arrives by email.</p>
         <p class="ask-group">Step 1: get the download</p>
         <h3 tabindex="-1">Choose your Mac and download</h3>
         <p><b>Which Mac do I have?</b> Apple menu &rsaquo; About This Mac: "Chip: Apple M&hellip;" means Apple silicon; a "Processor" line that names Intel means Intel.</p>
         <div class="row ask-mac">
-          <a class="button ask-mac-go" href="https://github.com/getghostwriter/getghostwriter.github.io/releases/download/v7.2.8/Ghost-Writer-7.2.8-mac-apple-silicon.dmg">Download for Apple silicon (403&nbsp;MB,&nbsp;untested)</a>
-          <a class="button ask-mac-go" href="https://github.com/getghostwriter/getghostwriter.github.io/releases/download/v7.2.8/Ghost-Writer-7.2.8-mac-intel.dmg">Download for Intel (419&nbsp;MB)</a>
+          <a class="button ask-mac-go" href="https://github.com/getghostwriter/getghostwriter.github.io/releases/download/mac-v7.2.9/Ghost-Writer-7.2.9-mac-apple-silicon.dmg">Download for Apple silicon (441&nbsp;MB)</a>
+          <a class="button ask-mac-go" href="https://github.com/getghostwriter/getghostwriter.github.io/releases/download/mac-v7.2.9/Ghost-Writer-7.2.9-mac-intel.dmg">Download for Intel (453&nbsp;MB,&nbsp;untested)</a>
         </div>
         <p class="ask-fine">For macOS 14 or newer. Keep this window open: the steps stay here while it downloads.</p>
-        <p class="ask-fine"><b>The Apple silicon version is untested:</b> it hasn't been tried on a Mac with Apple silicon yet. The Intel version has been tried on an Intel Mac.</p>
-        <p class="ask-fine">Ghost Writer for Mac includes FFmpeg (LGPL 2.1): <a href="https://github.com/getghostwriter/getghostwriter.github.io/releases/download/v7.2.8/Ghost-Writer-7.2.8-mac-ffmpeg-source.tar">FFmpeg source code</a>.</p>
+        <p class="ask-fine"><b>The Intel version is untested:</b> it hasn't been tried on an Intel Mac yet. The Apple silicon version has been tried on a Mac with Apple silicon.</p>
+        <p class="ask-fine">Ghost Writer for Mac includes FFmpeg (LGPL 2.1): <a href="https://github.com/getghostwriter/getghostwriter.github.io/releases/download/mac-v7.2.9/Ghost-Writer-7.2.9-mac-ffmpeg-source.tar">FFmpeg source code</a>.</p>
       </li>
-      <!-- round 1: the signed .dmg (steps 2 to 4); remove when the .dmg is no longer signed (release_mac.py make_dmg) -->
       <li class="ask-step">
-        <p class="ask-group">Step 2: your Mac blocks the download</p>
-        <h3 tabindex="-1">Open the download, then click Done</h3>
-        <p>When it finishes, open it from your Downloads folder. Your Mac says it could not verify the file and does not open it. <b>That is expected.</b> Click <b>Done</b>.</p>
-        <div class="m-alert ask-pic" role="img" aria-label="macOS says the download was not opened. Two buttons: Move to Trash and Done. Click Done.">
-          <span class="m-tile"><span class="m-disk"></span></span>
-          <p class="m-alert-title">&ldquo;Ghost-Writer&hellip;.dmg&rdquo; Not Opened</p>
+        <p class="ask-group">Step 2: install it</p>
+        <h3 tabindex="-1">Drag it into Applications</h3>
+        <p>Open the download from your Downloads folder. In the window that appears, drag Ghost Writer onto the Applications folder.</p>
+        <div class="m-dmg ask-pic" role="img" aria-label="The download's window: drag Ghost Writer onto the Applications folder">
+          <p class="m-dmg-head">Ghost Writer</p>
+          <div class="m-dmg-row">
+            <span class="m-dmg-icon"><span class="m-tile"><span class="art ghost-small"></span></span><b>Ghost Writer</b></span>
+            <span class="m-dmg-arrow"></span>
+            <span class="m-dmg-icon"><span class="m-folder"><i class="ask-tap"></i></span><b>Applications</b></span>
+          </div>
+        </div>
+      </li>
+      <li class="ask-step">
+        <p class="ask-group">Step 3: your Mac blocks it</p>
+        <h3 tabindex="-1">Open Ghost Writer, then click Done</h3>
+        <p>Open Ghost Writer from your Applications folder. Your Mac says it could not verify the app and does not open it. <b>That is expected.</b> Click <b>Done</b>.</p>
+        <div class="m-alert ask-pic" role="img" aria-label="macOS says Ghost Writer was not opened. Two buttons: Move to Trash and Done. Click Done.">
+          <span class="m-tile"><span class="art ghost-small"></span></span>
+          <p class="m-alert-title">&ldquo;Ghost Writer&rdquo; Not Opened</p>
           <span class="m-alert-pair"><span class="ask-ui">Move to Trash</span><span class="ask-ui">Done<i class="ask-tap"></i></span></span>
         </div>
-        <p class="ask-key"><b>Never click Move to Trash.</b> Nothing in this box opens the download: the next step does.</p>
+        <p class="ask-key"><b>Never click Move to Trash.</b> Nothing in this box opens the app: the next step does.</p>
       </li>
       <li class="ask-step ask-main">
-        <p class="ask-group">Step 3: the one people miss</p>
+        <p class="ask-group">Step 4: the one people miss</p>
         <h3 tabindex="-1">Open System Settings yourself</h3>
         <p class="ask-key"><b>Your Mac does not take you there.</b> After you click Done, nothing else happens until you do this.</p>
         <ol class="ask-do">
@@ -561,57 +557,20 @@
         </div>
       </li>
       <li class="ask-step ask-main">
-        <p class="ask-group">Step 4: allow the download</p>
+        <p class="ask-group">Step 5: allow it</p>
         <h3 tabindex="-1">Click Open Anyway</h3>
         <ol class="ask-do">
-          <li>Under Security, find the line that names the download file, and click <b>Open Anyway</b>.</li>
+          <li>Under Security, beside Ghost Writer, click <b>Open Anyway</b>.</li>
           <li>Your Mac asks once more. Click <b>Open Anyway</b>.</li>
-          <li>Enter your <b>Mac password</b>. The download's window opens.</li>
-        </ol>
-        <div class="m-ps-pic ask-pic"><img src="/assets/screens/mac-privacy-security-dmg.webp" width="950" height="380" alt="System Settings, Privacy &amp; Security, Security: &ldquo;Ghost-Writ&hellip;ilicon.dmg&rdquo; was blocked to protect your Mac, and the Open Anyway button" loading="lazy"><span class="m-ps-hit m-dmg-hit"><i class="ask-tap"></i></span></div>
-        <p class="ask-fine"><b>No Open Anyway button?</b> It only shows for about an hour after your Mac blocks the download. Open the download again, click Done, then come back here.</p>
-      </li>
-      <!-- end of round 1 -->
-      <li class="ask-step">
-        <p class="ask-group">Step 5: install it</p>
-        <h3 tabindex="-1">Drag it into Applications</h3>
-        <p>In the download's window, drag Ghost Writer onto the Applications folder. If the window isn't open, open the download again.</p>
-        <div class="m-dmg ask-pic" role="img" aria-label="The download's window: drag Ghost Writer onto the Applications folder">
-          <p class="m-dmg-head">Ghost Writer</p>
-          <div class="m-dmg-row">
-            <span class="m-dmg-icon"><span class="m-tile"><span class="art ghost-small"></span></span><b>Ghost Writer</b></span>
-            <span class="m-dmg-arrow"></span>
-            <span class="m-dmg-icon"><span class="m-folder"><i class="ask-tap"></i></span><b>Applications</b></span>
-          </div>
-        </div>
-      </li>
-      <li class="ask-step">
-        <p class="ask-group">Step 6: your Mac blocks the app</p>
-        <h3 tabindex="-1">Open Ghost Writer, then click Done</h3>
-        <p>Open Ghost Writer from your Applications folder. Your Mac says &ldquo;Ghost Writer&rdquo; was not opened. <b>That is expected</b>, the same as for the download. Click <b>Done</b>.</p>
-        <div class="m-alert ask-pic" role="img" aria-label="macOS says Ghost Writer was not opened. Two buttons: Move to Trash and Done. Click Done.">
-          <span class="m-tile"><span class="art ghost-small"></span></span>
-          <p class="m-alert-title">&ldquo;Ghost Writer&rdquo; Not Opened</p>
-          <span class="m-alert-pair"><span class="ask-ui">Move to Trash</span><span class="ask-ui">Done<i class="ask-tap"></i></span></span>
-        </div>
-        <p class="ask-key"><b>Never click Move to Trash.</b> One more visit to System Settings opens it.</p>
-      </li>
-      <li class="ask-step ask-main">
-        <p class="ask-group">Step 7: allow the app</p>
-        <h3 tabindex="-1">System Settings again: Open Anyway</h3>
-        <p class="ask-key"><b>Same place as before, and again you go there yourself.</b> This is the last time.</p>
-        <ol class="ask-do">
-          <li>Open <b>System Settings</b> from the Apple menu, click <b>Privacy &amp; Security</b>, and scroll all the way down to <b>Security</b>.</li>
-          <li>Beside Ghost Writer, click <b>Open Anyway</b>.</li>
-          <li>Your Mac asks once more. Click <b>Open Anyway</b>, then enter your <b>Mac password</b>.</li>
+          <li>Enter your <b>Mac password</b>. Ghost Writer opens.</li>
         </ol>
         <div class="m-ps-pic ask-pic"><img src="/assets/screens/mac-privacy-security.webp" width="928" height="340" alt="System Settings, Privacy &amp; Security, Security: &ldquo;Ghost Writer&rdquo; was blocked to protect your Mac, and the Open Anyway button" loading="lazy"><span class="m-ps-hit"><i class="ask-tap"></i></span></div>
         <p class="ask-fine"><b>No Open Anyway button?</b> It only shows for about an hour after your Mac blocks Ghost Writer. Open it again from Applications, click Done, then come back here.</p>
       </li>
       <li class="ask-step">
-        <p class="ask-group">Step 8: the permissions</p>
+        <p class="ask-group">Step 6: the permissions</p>
         <h3 tabindex="-1">Turn on three switches</h3>
-        <p>Ghost Writer opens and asks for three permissions: <b>Microphone</b>, <b>Accessibility</b> and <b>Input Monitoring</b>. The setup card on Ghost Writer's Home page shows each switch to turn on in <b>System Settings</b>.</p>
+        <p>Ghost Writer asks for three permissions: <b>Microphone</b>, <b>Accessibility</b> and <b>Input Monitoring</b>. The setup card on Ghost Writer's Home page shows each switch to turn on in <b>System Settings</b>.</p>
         <p class="ask-key"><b>You only do this once.</b> From now on Ghost Writer opens like any app, and its updates install without these steps.</p>
         <p><a href="/ghost-writer/help/#install-mac" class="ask-request">All the steps on one page</a></p>
       </li>
