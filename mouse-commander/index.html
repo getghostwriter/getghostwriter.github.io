@@ -22,7 +22,7 @@
 <link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
 <link rel="preload" href="/assets/fonts/GrenzeGotisch-Site.woff" as="font" type="font/woff" crossorigin>
-<link rel="stylesheet" href="/assets/site.5f4785ba43.css">
+<link rel="stylesheet" href="/assets/site.70826b38e4.css">
 <link rel="stylesheet" href="/assets/scenes.e36ffe90dc.css">
 <link rel="stylesheet" href="/assets/request.55162ab120.css">
 <link rel="stylesheet" href="/assets/mc.7416cdf40a.css">
@@ -329,38 +329,50 @@
          with Back / Next and counts the steps itself, so a step can be removed without touching the script.
          The cadence is Mouse Commander's (owner, 2026-12-01: "we need cadence of steps just like this"): a heads-up
          before the download, the blocked box (Done, never Move to Trash), then System Settings and Open Anyway as
-         their own numbered, lit steps (.ask-main), and "you only do this once" last. Ghost Writer is blocked twice (the
-         signed .dmg, then the app), so that pair of steps comes twice. The "Step N" labels are typed: renumber them when
-         a step goes (round 1 below). -->
+         their own numbered, lit steps (.ask-main), and "you only do this once" last. macOS blocks Ghost Writer once, the
+         app itself (the .dmg is not signed, from 7.2.9: release_mac.py make_dmg). The "Step N" labels are typed:
+         renumber them when a step goes. -->
     <ol class="ask-walk">
       <li class="ask-step">
-        <p class="ask-key"><b>Good to know first:</b> your Mac blocks Ghost Writer twice the first time, once for the download file and once for the app. Each time, <b>you open System Settings yourself</b> and click <b>Open Anyway</b>. It takes a few minutes and you do it once. These steps show every click.</p>
-        <p>Ghost Writer 7.2.8 for Mac opens with an access key. No key yet? <a href="/ghost-writer/#request" class="ask-request">Request one first</a>: it arrives by email.</p>
+        <p class="ask-key"><b>Good to know first:</b> your Mac blocks Ghost Writer the first time you open it. To allow it, <b>you open System Settings yourself</b> and click <b>Open Anyway</b>. It takes about a minute and you do it once. These steps show every click.</p>
+        <p>Ghost Writer 7.2.9 for Mac opens with an access key. No key yet? <a href="/ghost-writer/#request" class="ask-request">Request one first</a>: it arrives by email.</p>
         <p class="ask-group">Step 1: get the download</p>
         <h3 tabindex="-1">Choose your Mac and download</h3>
         <p><b>Which Mac do I have?</b> Apple menu &rsaquo; About This Mac: "Chip: Apple M&hellip;" means Apple silicon; a "Processor" line that names Intel means Intel.</p>
         <div class="row ask-mac">
-          <a class="button ask-mac-go" href="https://github.com/getghostwriter/getghostwriter.github.io/releases/download/v7.2.8/Ghost-Writer-7.2.8-mac-apple-silicon.dmg">Download for Apple silicon (403&nbsp;MB,&nbsp;untested)</a>
-          <a class="button ask-mac-go" href="https://github.com/getghostwriter/getghostwriter.github.io/releases/download/v7.2.8/Ghost-Writer-7.2.8-mac-intel.dmg">Download for Intel (419&nbsp;MB)</a>
+          <a class="button ask-mac-go" href="https://github.com/getghostwriter/getghostwriter.github.io/releases/download/mac-v7.2.9/Ghost-Writer-7.2.9-mac-apple-silicon.dmg">Download for Apple silicon (441&nbsp;MB)</a>
+          <a class="button ask-mac-go" href="https://github.com/getghostwriter/getghostwriter.github.io/releases/download/mac-v7.2.9/Ghost-Writer-7.2.9-mac-intel.dmg">Download for Intel (453&nbsp;MB,&nbsp;untested)</a>
         </div>
         <p class="ask-fine">For macOS 14 or newer. Keep this window open: the steps stay here while it downloads.</p>
-        <p class="ask-fine"><b>The Apple silicon version is untested:</b> it hasn't been tried on a Mac with Apple silicon yet. The Intel version has been tried on an Intel Mac.</p>
-        <p class="ask-fine">Ghost Writer for Mac includes FFmpeg (LGPL 2.1): <a href="https://github.com/getghostwriter/getghostwriter.github.io/releases/download/v7.2.8/Ghost-Writer-7.2.8-mac-ffmpeg-source.tar">FFmpeg source code</a>.</p>
+        <p class="ask-fine"><b>The Intel version is untested:</b> it hasn't been tried on an Intel Mac yet. The Apple silicon version has been tried on a Mac with Apple silicon.</p>
+        <p class="ask-fine">Ghost Writer for Mac includes FFmpeg (LGPL 2.1): <a href="https://github.com/getghostwriter/getghostwriter.github.io/releases/download/mac-v7.2.9/Ghost-Writer-7.2.9-mac-ffmpeg-source.tar">FFmpeg source code</a>.</p>
       </li>
-      <!-- round 1: the signed .dmg (steps 2 to 4); remove when the .dmg is no longer signed (release_mac.py make_dmg) -->
       <li class="ask-step">
-        <p class="ask-group">Step 2: your Mac blocks the download</p>
-        <h3 tabindex="-1">Open the download, then click Done</h3>
-        <p>When it finishes, open it from your Downloads folder. Your Mac says it could not verify the file and does not open it. <b>That is expected.</b> Click <b>Done</b>.</p>
-        <div class="m-alert ask-pic" role="img" aria-label="macOS says the download was not opened. Two buttons: Move to Trash and Done. Click Done.">
-          <span class="m-tile"><span class="m-disk"></span></span>
-          <p class="m-alert-title">&ldquo;Ghost-Writer&hellip;.dmg&rdquo; Not Opened</p>
+        <p class="ask-group">Step 2: install it</p>
+        <h3 tabindex="-1">Drag it into Applications</h3>
+        <p>Open the download from your Downloads folder. In the window that appears, drag Ghost Writer onto the Applications folder.</p>
+        <div class="m-dmg ask-pic" role="img" aria-label="The download's window: drag Ghost Writer onto the Applications folder">
+          <p class="m-dmg-head">Ghost Writer</p>
+          <div class="m-dmg-row">
+            <span class="m-dmg-icon"><span class="m-tile"><span class="art ghost-small"></span></span><b>Ghost Writer</b></span>
+            <span class="m-dmg-arrow"></span>
+            <span class="m-dmg-icon"><span class="m-folder"><i class="ask-tap"></i></span><b>Applications</b></span>
+          </div>
+        </div>
+      </li>
+      <li class="ask-step">
+        <p class="ask-group">Step 3: your Mac blocks it</p>
+        <h3 tabindex="-1">Open Ghost Writer, then click Done</h3>
+        <p>Open Ghost Writer from your Applications folder. Your Mac says it could not verify the app and does not open it. <b>That is expected.</b> Click <b>Done</b>.</p>
+        <div class="m-alert ask-pic" role="img" aria-label="macOS says Ghost Writer was not opened. Two buttons: Move to Trash and Done. Click Done.">
+          <span class="m-tile"><span class="art ghost-small"></span></span>
+          <p class="m-alert-title">&ldquo;Ghost Writer&rdquo; Not Opened</p>
           <span class="m-alert-pair"><span class="ask-ui">Move to Trash</span><span class="ask-ui">Done<i class="ask-tap"></i></span></span>
         </div>
-        <p class="ask-key"><b>Never click Move to Trash.</b> Nothing in this box opens the download: the next step does.</p>
+        <p class="ask-key"><b>Never click Move to Trash.</b> Nothing in this box opens the app: the next step does.</p>
       </li>
       <li class="ask-step ask-main">
-        <p class="ask-group">Step 3: the one people miss</p>
+        <p class="ask-group">Step 4: the one people miss</p>
         <h3 tabindex="-1">Open System Settings yourself</h3>
         <p class="ask-key"><b>Your Mac does not take you there.</b> After you click Done, nothing else happens until you do this.</p>
         <ol class="ask-do">
@@ -374,57 +386,20 @@
         </div>
       </li>
       <li class="ask-step ask-main">
-        <p class="ask-group">Step 4: allow the download</p>
+        <p class="ask-group">Step 5: allow it</p>
         <h3 tabindex="-1">Click Open Anyway</h3>
         <ol class="ask-do">
-          <li>Under Security, find the line that names the download file, and click <b>Open Anyway</b>.</li>
+          <li>Under Security, beside Ghost Writer, click <b>Open Anyway</b>.</li>
           <li>Your Mac asks once more. Click <b>Open Anyway</b>.</li>
-          <li>Enter your <b>Mac password</b>. The download's window opens.</li>
-        </ol>
-        <div class="m-ps-pic ask-pic"><img src="/assets/screens/mac-privacy-security-dmg.webp" width="950" height="380" alt="System Settings, Privacy &amp; Security, Security: &ldquo;Ghost-Writ&hellip;ilicon.dmg&rdquo; was blocked to protect your Mac, and the Open Anyway button" loading="lazy"><span class="m-ps-hit m-dmg-hit"><i class="ask-tap"></i></span></div>
-        <p class="ask-fine"><b>No Open Anyway button?</b> It only shows for about an hour after your Mac blocks the download. Open the download again, click Done, then come back here.</p>
-      </li>
-      <!-- end of round 1 -->
-      <li class="ask-step">
-        <p class="ask-group">Step 5: install it</p>
-        <h3 tabindex="-1">Drag it into Applications</h3>
-        <p>In the download's window, drag Ghost Writer onto the Applications folder. If the window isn't open, open the download again.</p>
-        <div class="m-dmg ask-pic" role="img" aria-label="The download's window: drag Ghost Writer onto the Applications folder">
-          <p class="m-dmg-head">Ghost Writer</p>
-          <div class="m-dmg-row">
-            <span class="m-dmg-icon"><span class="m-tile"><span class="art ghost-small"></span></span><b>Ghost Writer</b></span>
-            <span class="m-dmg-arrow"></span>
-            <span class="m-dmg-icon"><span class="m-folder"><i class="ask-tap"></i></span><b>Applications</b></span>
-          </div>
-        </div>
-      </li>
-      <li class="ask-step">
-        <p class="ask-group">Step 6: your Mac blocks the app</p>
-        <h3 tabindex="-1">Open Ghost Writer, then click Done</h3>
-        <p>Open Ghost Writer from your Applications folder. Your Mac says &ldquo;Ghost Writer&rdquo; was not opened. <b>That is expected</b>, the same as for the download. Click <b>Done</b>.</p>
-        <div class="m-alert ask-pic" role="img" aria-label="macOS says Ghost Writer was not opened. Two buttons: Move to Trash and Done. Click Done.">
-          <span class="m-tile"><span class="art ghost-small"></span></span>
-          <p class="m-alert-title">&ldquo;Ghost Writer&rdquo; Not Opened</p>
-          <span class="m-alert-pair"><span class="ask-ui">Move to Trash</span><span class="ask-ui">Done<i class="ask-tap"></i></span></span>
-        </div>
-        <p class="ask-key"><b>Never click Move to Trash.</b> One more visit to System Settings opens it.</p>
-      </li>
-      <li class="ask-step ask-main">
-        <p class="ask-group">Step 7: allow the app</p>
-        <h3 tabindex="-1">System Settings again: Open Anyway</h3>
-        <p class="ask-key"><b>Same place as before, and again you go there yourself.</b> This is the last time.</p>
-        <ol class="ask-do">
-          <li>Open <b>System Settings</b> from the Apple menu, click <b>Privacy &amp; Security</b>, and scroll all the way down to <b>Security</b>.</li>
-          <li>Beside Ghost Writer, click <b>Open Anyway</b>.</li>
-          <li>Your Mac asks once more. Click <b>Open Anyway</b>, then enter your <b>Mac password</b>.</li>
+          <li>Enter your <b>Mac password</b>. Ghost Writer opens.</li>
         </ol>
         <div class="m-ps-pic ask-pic"><img src="/assets/screens/mac-privacy-security.webp" width="928" height="340" alt="System Settings, Privacy &amp; Security, Security: &ldquo;Ghost Writer&rdquo; was blocked to protect your Mac, and the Open Anyway button" loading="lazy"><span class="m-ps-hit"><i class="ask-tap"></i></span></div>
         <p class="ask-fine"><b>No Open Anyway button?</b> It only shows for about an hour after your Mac blocks Ghost Writer. Open it again from Applications, click Done, then come back here.</p>
       </li>
       <li class="ask-step">
-        <p class="ask-group">Step 8: the permissions</p>
+        <p class="ask-group">Step 6: the permissions</p>
         <h3 tabindex="-1">Turn on three switches</h3>
-        <p>Ghost Writer opens and asks for three permissions: <b>Microphone</b>, <b>Accessibility</b> and <b>Input Monitoring</b>. The setup card on Ghost Writer's Home page shows each switch to turn on in <b>System Settings</b>.</p>
+        <p>Ghost Writer asks for three permissions: <b>Microphone</b>, <b>Accessibility</b> and <b>Input Monitoring</b>. The setup card on Ghost Writer's Home page shows each switch to turn on in <b>System Settings</b>.</p>
         <p class="ask-key"><b>You only do this once.</b> From now on Ghost Writer opens like any app, and its updates install without these steps.</p>
         <p><a href="/ghost-writer/help/#install-mac" class="ask-request">All the steps on one page</a></p>
       </li>
