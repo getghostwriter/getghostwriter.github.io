@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Ghost Writer: voice typing and a voice workspace for Windows and Mac</title>
-<meta name="description" content="Hold a key, talk, and your words appear in almost any app. Then rewrite, take notes, find a file, or say Hey Ghost. Windows and Mac.">
+<title>Ghost Writer: your workflow, supercharged, on Windows and Mac</title>
+<meta name="description" content="Ghost Writer types what you say in almost any app, then plans your day, finds any file, runs your computer by voice and shows the time you save.">
 <link rel="canonical" href="https://ghostmediaworks.com/ghost-writer/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Ghost Media Works">
 <meta property="og:title" content="Ghost Writer: say it, and it&#x27;s typed">
-<meta property="og:description" content="Hold a key, talk, and your words appear in almost any app. Then rewrite, take notes, find a file, or say Hey Ghost. Windows and Mac.">
+<meta property="og:description" content="Ghost Writer types what you say in almost any app, then plans your day, finds any file, runs your computer by voice and shows the time you save.">
 <meta property="og:url" content="https://ghostmediaworks.com/ghost-writer/">
 <meta property="og:image" content="https://ghostmediaworks.com/assets/social-ghost-writer.bffd97f687.png">
 <meta property="og:image:width" content="1200">
@@ -22,10 +22,10 @@
 <link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
 <link rel="preload" href="/assets/fonts/GrenzeGotisch-Site.woff" as="font" type="font/woff" crossorigin>
-<link rel="stylesheet" href="/assets/site.70826b38e4.css">
+<link rel="stylesheet" href="/assets/site.23281e5d5d.css">
 <link rel="stylesheet" href="/assets/scenes.e36ffe90dc.css">
 <link rel="stylesheet" href="/assets/request.55162ab120.css">
-<link rel="stylesheet" href="/assets/gw.5e66b05dba.css">
+<link rel="stylesheet" href="/assets/gw.b953e1be8c.css">
 <script src="/assets/head.3d74d729cb.js"></script><!-- theme, old-link forwarding, intro flag: runs before the page paints (no defer) -->
 <script type="application/ld+json">
 {
@@ -83,7 +83,7 @@
    "fileSize": "468 MB",
    "downloadUrl": "https://github.com/getghostwriter/getghostwriter.github.io/releases/latest/download/Ghost-Writer-Setup.exe",
    "releaseNotes": "https://ghostmediaworks.com/ghost-writer/changelog/",
-   "description": "Hold a key, talk, and your words appear in almost any app. Then rewrite, take notes, find a file, or say Hey Ghost. Windows and Mac.",
+   "description": "Ghost Writer types what you say in almost any app, then plans your day, finds any file, runs your computer by voice and shows the time you save.",
    "image": "https://ghostmediaworks.com/assets/screens/home-dark.webp",
    "screenshot": [
     "https://ghostmediaworks.com/assets/screens/home-dark.webp",
@@ -138,21 +138,26 @@
   </div>
 </header>
 <main id="main" tabindex="-1">
-<!-- Ghost Writer's product film (dev/design/site-film/PLAN.html chapter 08, scenes W1 to W10).
-     Scene kit pieces used (site/assets/scenes.*, manual dev/design/site-film/README.md): .scene with data-play (hero, W9)
-     and data-loop (W2 to W6, W8), .glow + washes (indigo, violet), .type (on the playhead and data-live), .keys, .pill (+ .wipe,
-     data-voice, data-state), .art (ghost, ghost-small, listen-ghost), .window.doc, .menu, .toast, .confirm, .dialog,
-     .ui-btn, .cue, .build (list), .wipe (waveform), .meter, .switch (Wi-Fi; Standard/Advanced with ways), .chooser/.chip
-     + .ways, .more. Page-only look and the bits the kit lacks (selection, playhead, password box, travelling light, the
-     no-script stacking) are gw-* in assets/gw.css; gw.js sets W2's pill state and replays the hero after the intro.
+<!-- Ghost Writer's product film (dev/design/site-film/PLAN.html chapter 08), rebuilt 2026-12-06 as the workflow pitch
+     (owner: "a powerhouse for your workflow, not just a dictation app"). Order: hero, three ways, voice commands
+     (#hey-ghost), Planner, Search, the Mac's clipboard list, fix and voice notes in one scene (#fix, with a #voice-notes
+     anchor so old links land), stats, workspace, privacy, modes, get it, request, download, answers.
+     Scene kit pieces used (site/assets/scenes.*, manual dev/design/site-film/README.md): .scene with data-play (hero,
+     stats, workspace, request) and data-loop (the rest), .glow + washes (indigo, violet), .type (on the playhead and
+     data-live), .keys, .pill (+ .wipe, data-voice, data-state), .art (ghost, ghost-small, listen-ghost), .window.doc,
+     .menu, .toast, .confirm, .dialog, .ui-btn, .cue, .build (list), .wipe (waveform), .meter, .count, .calendar, .switch
+     (Wi-Fi; Keep my computers in step; Standard/Advanced, each with ways), .chooser/.chip + .ways, .more. Page-only look
+     and the bits the kit lacks (selection, playhead, password box, search bar, task rows, stat tiles, travelling light,
+     the no-script stacking) are gw-* in assets/gw.css; gw.js sets the three ways' pill state, opens the voice note for
+     #voice-notes and fits each picture to its stage.
      Frame pieces: .hero-film blocks, the wave field (motion.js), the request form and download box partials. -->
 <section class="hero-film scene wave-host gw-film" data-scene="hero" data-play="1500" aria-labelledby="hero-t">
   <canvas class="wave-field" aria-hidden="true"></canvas>
   <div class="wrap hero-in">
     <div class="hero-words">
       <p class="eyebrow">Ghost Writer</p>
-      <h1 id="hero-t">Say it. <em>It's typed.</em></h1>
-      <p class="hero-line">Hold a key and talk. Your words appear in almost any app. Then rewrite a line, keep a voice note, find a file, or say Hey Ghost.</p>
+      <h1 id="hero-t">Your workflow, supercharged.</h1>
+      <p class="hero-line">Ghost Writer types what you say in any app. Then it goes further: plans your day, finds any file, runs your computer by voice, and shows the time you've saved.</p>
       <div class="hero-actions">
         <a class="button" href="#request">Get access</a>
         <a class="text-link" href="#download">Got your key? Download</a>
@@ -178,7 +183,7 @@
     <div class="words">
       <p class="eyebrow">Three ways to talk</p>
       <h2 id="ways-t">Talk the way you work.</h2>
-      <p class="line">Hold Ctrl+Win (Fn on a Mac) and talk. Press Win+Alt (Fn+Space on a Mac) once, and it keeps listening. Or say Hey Ghost.</p>
+      <p class="line">Hold Ctrl+Win (Fn on a Mac) and talk. Press Win+Alt (Fn+Space on a Mac) once for hands-free. Or say Hey Ghost.</p>
       <div class="chooser" role="group" aria-label="Ways to talk">
         <button type="button" class="chip" aria-pressed="true" data-way="hold">Hold a key</button>
         <button type="button" class="chip" aria-pressed="false" data-way="free">Hands-free</button>
@@ -207,124 +212,248 @@
   </div>
 </section>
 
-<section class="scene gw-film" id="fix" data-chapter="Fix and rewrite" data-scene="fix" data-loop="7200" data-way="quick" aria-labelledby="fix-t">
+<section class="scene gw-film" id="hey-ghost" data-chapter="Voice commands" data-scene="hey" data-loop="8000" data-way="built" aria-labelledby="hey-t">
   <div class="wrap scene-in">
     <div class="words">
-      <p class="eyebrow">Fix and rewrite</p>
-      <h2 id="fix-t">Select it. Make it better.</h2>
-      <p class="line">Select text in any app. On Windows, a small ghost appears beside it. Nothing changes until you click Replace.</p>
-      <div class="chooser" role="group" aria-label="Ways to fix text">
-        <button type="button" class="chip" aria-pressed="true" data-way="quick">Quick fix</button>
-        <button type="button" class="chip" aria-pressed="false" data-way="ai" data-wash="violet">With AI</button>
-        <button type="button" class="chip" aria-pressed="false" data-way="voice">By voice</button>
+      <p class="eyebrow">Voice commands &middot; beta</p>
+      <h2 id="hey-t">Say it, and it's done.</h2>
+      <p class="line">Say Hey Ghost, then what you need: open an app, a file or a tab, set a timer, or press a key. Or make your own command, with up to ten ways to say it.</p>
+      <div class="chooser" role="group" aria-label="Kinds of voice command">
+        <button type="button" class="chip" aria-pressed="true" data-way="built">Built in</button>
+        <button type="button" class="chip" aria-pressed="false" data-way="own">Your own</button>
       </div>
-      <p class="gw-chipnote">AI rewrites use your own AI if you connect one, or Advanced mode's AI on Windows.</p>
-      <details class="more"><summary>More</summary><p>Fix spelling and grammar on any computer. With your own AI or Advanced mode, make it shorter or friendlier, or turn it into an email. On Windows, pick Read aloud to hear it, or right-click the selected text to bring the ghost back. The small ghost, rewriting by voice and Read aloud are Windows only for now.</p></details>
-    </div>
-    <div class="stage" data-wash="indigo">
-      <span class="glow" aria-hidden="true"></span>
-      <div class="gw-col">
-        <div class="window doc star" data-title="Notes">
-          <div class="body gw-swap">
-            <p class="cue gw-stack" data-until=".62"><span>sorry im running late, start the meeting without me</span><span class="gw-sel cue" data-at=".06" aria-hidden="true"><span>sorry im running late, start the meeting without me</span></span></p>
-            <div class="ways">
-              <p data-way="quick" class="type" data-from=".62" data-to=".88">Sorry, I'm running late. Start the meeting without me.</p>
-              <p data-way="ai" class="cue" data-at=".64">So sorry, I'm running a little late! Please start without me.</p>
-              <p data-way="voice" class="cue" data-at=".64">Running late. Start without me.</p>
-            </div>
-          </div>
-        </div>
-        <div class="gw-pop">
-          <span class="art ghost-small cue" data-at=".12" role="img" aria-label="Ghost Writer's small ghost, next to the selection"></span>
-          <div class="ways gw-pop-in">
-            <div data-way="quick"><ul class="menu" data-at=".22" data-until=".58" aria-label="Quick fixes menu"><li class="head">Quick fixes</li><li data-at=".38">Fix spelling and grammar</li><li>Fix spelling only</li></ul></div>
-            <div data-way="ai" class="gw-swap">
-              <ul class="menu" data-at=".18" data-until=".4" aria-label="Rewrite menu"><li class="head">Rewrite with AI</li><li>Make it shorter</li><li data-at=".29">Make it friendlier</li><li>Turn into an email</li></ul>
-              <div class="dialog" data-at=".42" data-until=".64"><p class="dialog-title">Make it friendlier</p><p>So sorry, I'm running a little late! Please start without me.</p><p class="dialog-row"><span class="ui-btn">Cancel</span><span class="ui-btn primary">Replace</span></p></div>
-            </div>
-            <div data-way="voice"><p class="gw-said cue" data-at=".24" data-until=".6">“Hey Ghost, make this shorter”</p></div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="scene gw-film" id="hey-ghost" data-chapter="Hey Ghost" data-scene="hey" data-loop="8000" data-way="say" aria-labelledby="hey-t">
-  <div class="wrap scene-in">
-    <div class="words">
-      <p class="eyebrow">Hey Ghost &middot; beta</p>
-      <h2 id="hey-t">Say Hey Ghost. It handles the rest.</h2>
-      <p class="line">Open an app, set a timer, or switch a tab. Always listening stays off until you turn it on. A soft sound confirms the command.</p>
-      <div class="chooser" role="group" aria-label="Ways to give a command">
-        <button type="button" class="chip" aria-pressed="true" data-way="say">Say “Hey Ghost”</button>
-        <button type="button" class="chip" aria-pressed="false" data-way="hold">Hold a key</button>
-      </div>
-      <details class="more"><summary>More</summary><p>Every command starts with “Hey Ghost”. On Windows, hold Ctrl+Alt and say the command without those words. On a Mac, hold Fn+Control, or Control+Option+Command if your keyboard has no Fn key. When it isn't sure, it asks first.</p></details>
+      <details class="more"><summary>More</summary><ul>
+        <li>Every command starts with “Hey Ghost”. Always listening stays off until you turn it on, and a soft sound confirms each command. When it isn't sure, it asks first.</li>
+        <li>On Windows, hold Ctrl+Alt and say the command without those words. On a Mac, hold Fn+Control, or Control+Option+Command if your keyboard has no Fn key.</li>
+        <li><b>Your own commands</b> open a website, an app, a file or a folder, press keys, or type text for you.</li>
+      </ul></details>
     </div>
     <div class="stage" data-wash="indigo">
       <span class="glow" aria-hidden="true"></span>
       <div class="gw-col">
         <span class="art listen-ghost gw-listen" role="img" aria-label="The ghost listening"></span>
-        <div class="ways gw-trigger">
-          <p class="gw-said" data-way="say">“Hey Ghost,”</p>
-          <span class="keys" data-way="hold" aria-label="Ctrl plus Alt, held"><kbd data-at=".03" data-until=".96">Ctrl</kbd>+<kbd data-at=".05" data-until=".96">Alt</kbd></span>
-        </div>
-        <div class="gw-swap gw-cmds">
-          <p class="gw-cmd cue" data-until=".32"><span class="type" data-from=".05" data-to=".14">next tab</span></p>
-          <p class="gw-cmd cue" data-at=".36" data-until=".66"><span class="type" data-from=".37" data-to=".46">set a timer for ten</span></p>
-          <p class="gw-cmd cue" data-at=".7"><span class="type" data-from=".71" data-to=".79">open Spotify</span></p>
-        </div>
-        <div class="gw-swap gw-answers">
-          <div class="toast" data-at=".17" data-until=".32"><span class="art ghost-small" aria-hidden="true"></span>Next tab</div>
-          <div class="confirm" data-at=".48" data-until=".66">
-            <p class="confirm-title">Did I get that right? <span class="confirm-x" aria-hidden="true">✕</span></p>
-            <p>You said “set a timer for ten”. Did you mean:</p>
-            <p class="confirm-pick">Set a timer for 10 minutes</p>
-            <p class="confirm-row"><span>Click, or say “yes” or “no”.</span><span class="ui-btn">No</span><span class="ui-btn primary">Yes</span></p>
+        <div class="ways gw-hey">
+          <div class="gw-col" data-way="built">
+            <p class="gw-said">“Hey Ghost,”</p>
+            <div class="gw-swap gw-cmds">
+              <p class="gw-cmd cue" data-until=".32"><span class="type" data-from=".05" data-to=".14">next tab</span></p>
+              <p class="gw-cmd cue" data-at=".36" data-until=".66"><span class="type" data-from=".37" data-to=".46">set a timer for ten</span></p>
+              <p class="gw-cmd cue" data-at=".7"><span class="type" data-from=".71" data-to=".79">open Spotify</span></p>
+            </div>
+            <div class="gw-swap gw-answers">
+              <div class="toast" data-at=".17" data-until=".32"><span class="art ghost-small" aria-hidden="true"></span>Next tab</div>
+              <div class="confirm" data-at=".48" data-until=".66">
+                <p class="confirm-title">Did I get that right? <span class="confirm-x" aria-hidden="true">✕</span></p>
+                <p>You said “set a timer for ten”. Did you mean:</p>
+                <p class="confirm-pick">Set a timer for 10 minutes</p>
+                <p class="confirm-row"><span>Click, or say “yes” or “no”.</span><span class="ui-btn">No</span><span class="ui-btn primary">Yes</span></p>
+              </div>
+              <div class="toast" data-at=".82"><span class="art ghost-small" aria-hidden="true"></span>Spotify</div>
+            </div>
           </div>
-          <div class="toast" data-at=".82"><span class="art ghost-small" aria-hidden="true"></span>Spotify</div>
+          <div class="gw-col" data-way="own">
+            <div class="window doc star" data-title="Your own voice commands">
+              <div class="body">
+                <p class="gw-label">Ways to say it</p>
+                <ol class="build" data-from=".04" data-to=".36" aria-label="Ways to say it"><li>open my budget</li><li>budget time</li><li>show the budget</li></ol>
+                <p class="gw-label gw-does cue" data-at=".42">What it does: open the file Budget.xlsx</p>
+              </div>
+            </div>
+            <p class="gw-said cue" data-at=".6">“Hey Ghost, budget time”</p>
+            <div class="toast" data-at=".8"><span class="art ghost-small" aria-hidden="true"></span>Budget.xlsx</div>
+          </div>
         </div>
       </div>
     </div>
   </div>
 </section>
 
-<section class="scene gw-film" id="voice-notes" data-chapter="Voice notes" data-scene="notes" data-loop="7200" data-way="record" aria-labelledby="notes-t">
+<section class="scene gw-film" id="planner" data-chapter="Planner" data-scene="planner" data-loop="7200" data-way="here" aria-labelledby="planner-t">
   <div class="wrap scene-in">
     <div class="words">
-      <p class="eyebrow">Voice notes &middot; beta</p>
-      <h2 id="notes-t">Talk now. Find it later.</h2>
-      <p class="line">Record a note, play it back, and search what you said. Fix a word once, and Ghost Writer uses it next time.</p>
-      <div class="chooser" role="group" aria-label="Ways to make a voice note">
-        <button type="button" class="chip" aria-pressed="true" data-way="record">Record</button>
-        <button type="button" class="chip" aria-pressed="false" data-way="import">Import from phone</button>
-        <button type="button" class="chip" aria-pressed="false" data-way="train">Train My Ghost</button>
-      </div>
-      <details class="more"><summary>More</summary><p>Train My Ghost: fix the words it wasn't sure of, and your Ghost learns them for next time, in dictation too.</p></details>
+      <p class="eyebrow">Planner</p>
+      <h2 id="planner-t">Your plans, on every computer.</h2>
+      <p class="line">Notes, to-do lists with due dates, repeats and reminders, and a calendar. Turn on Keep my computers in step, and they match on all your computers within ten minutes.</p>
+      <details class="more"><summary>More</summary><ul>
+        <li>Plan by voice: “Hey Ghost, add milk to my groceries list” or “remind me to call Mom tomorrow at 3”.</li>
+        <li>Keep my computers in step is off until you turn it on, on each computer (on Windows, Keep my PCs in step). A copy waits on our key server, locked with your key. Recordings, past dictations and pictures in notes stay where they are.</li>
+      </ul></details>
     </div>
     <div class="stage" data-wash="indigo">
       <span class="glow" aria-hidden="true"></span>
-      <div class="window star gw-note" data-title="Voice notes">
-        <div class="body">
-          <div class="ways gw-note-head">
-            <p data-way="record"><span class="gw-rec" aria-hidden="true"></span>Recording &middot; Monday</p>
-            <p data-way="import">From your phone &middot; Monday.m4a</p>
-            <p data-way="train">Train My Ghost &middot; 1 word to check</p>
+      <div class="gw-col">
+        <div class="window doc star" data-title="Planner &middot; To-do">
+          <div class="body">
+            <ol class="build gw-tasks" data-from=".06" data-to=".5" aria-label="Tasks">
+              <li><span>Send the report</span><small>Friday</small></li>
+              <li><span>Water the plants</span><small>Every week</small></li>
+              <li><span>Call Sam</span><small>Reminder 3:00 PM</small></li>
+            </ol>
           </div>
-          <div class="gw-wave">
-            <svg class="wipe" data-from=".02" data-to=".22" viewBox="0 0 600 80" preserveAspectRatio="none" aria-hidden="true"><path d="M6 32 V48M18.5 19 V61M31 9 V71M43.5 6 V74M56 11 V69M68.5 22 V58M81 28 V52M93.5 18 V62M106 14 V66M118.5 17 V63M131 24 V56M143.5 30 V50M156 31 V49M168.5 30 V50M181 26 V54M193.5 34 V46M206 34 V46M218.5 30 V50M231 22 V58M243.5 12 V68M256 7 V73M268.5 10 V70M281 20 V60M293.5 29 V51M306 17 V63M318.5 11 V69M331 12 V68M343.5 19 V61M356 28 V52M368.5 29 V51M381 28 V52M393.5 36 V44M406 36 V44M418.5 26 V54M431 30 V50M443.5 25 V55M456 16 V64M468.5 10 V70M481 11 V69M493.5 19 V61M506 31 V49M518.5 18 V62M531 10 V70M543.5 9 V71M556 15 V65M568.5 25 V55M581 29 V51M593.5 24 V56"/></svg>
-            <span class="gw-head" aria-hidden="true"></span>
+        </div>
+        <div class="gw-wifi-row">
+          <button type="button" class="switch" aria-checked="false" aria-label="Keep my computers in step" data-way-on="all" data-way-off="here"><span>This computer</span><i aria-hidden="true"></i><span>Every computer</span></button>
+          <p class="ways gw-wifi-note"><span data-way="here">Off until you turn it on.</span> <span data-way="all">Matched within ten minutes.</span></p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="scene gw-film" id="search" data-chapter="Search" data-scene="search" data-loop="6400" data-way="win" aria-labelledby="search-t">
+  <div class="wrap scene-in">
+    <div class="words">
+      <p class="eyebrow">Search your PC or Mac</p>
+      <h2 id="search-t">Find anything in seconds.</h2>
+      <p class="line">Press Alt+Shift+S on Windows or Control+Shift+S on a Mac, or say “Hey Ghost, search my computer”. Files, folders, apps and settings show as you type.</p>
+      <div class="chooser" role="group" aria-label="Ways to open Search">
+        <button type="button" class="chip" aria-pressed="true" data-way="win">Windows</button>
+        <button type="button" class="chip" aria-pressed="false" data-way="mac">Mac</button>
+        <button type="button" class="chip" aria-pressed="false" data-way="voice">By voice</button>
+      </div>
+      <details class="more"><summary>More</summary><p>It finds things by name, never by what's inside them. Type several words to find names that have all of them. Press Enter to open one, or Show in folder to see where it is. Or say it all at once: “Hey Ghost, find taxes”.</p></details>
+    </div>
+    <div class="stage" data-wash="indigo">
+      <span class="glow" aria-hidden="true"></span>
+      <div class="gw-col">
+        <div class="ways gw-trigger">
+          <span class="keys" data-way="win" aria-label="Alt plus Shift plus S"><kbd data-at=".03" data-until=".12">Alt</kbd>+<kbd data-at=".04" data-until=".12">Shift</kbd>+<kbd data-at=".05" data-until=".12">S</kbd></span>
+          <span class="keys" data-way="mac" aria-label="Control plus Shift plus S"><kbd data-at=".03" data-until=".12">Control</kbd>+<kbd data-at=".04" data-until=".12">Shift</kbd>+<kbd data-at=".05" data-until=".12">S</kbd></span>
+          <p class="gw-said" data-way="voice">“Hey Ghost, search my computer”</p>
+        </div>
+        <div class="window doc star" data-title="Search">
+          <div class="body">
+            <p class="gw-bar"><span class="type" data-from=".16" data-to=".26">taxes</span></p>
+            <ol class="build gw-tasks" data-from=".28" data-to=".6" aria-label="Results">
+              <li><span>Taxes 2026.pdf</span><small>Documents</small></li>
+              <li><span>Taxes</span><small>Folder</small></li>
+              <li><span>Taxes checklist.docx</span><small>Documents</small></li>
+            </ol>
           </div>
-          <div class="ways">
-            <p data-way="record" class="type" data-from=".25" data-to=".88">Call Priya about the Henley contract on Friday.</p>
-            <p data-way="import" class="type" data-from=".25" data-to=".88">Call Priya about the Henley contract on Friday.</p>
-            <div data-way="train">
-              <p class="type" data-from=".22" data-to=".46">Call Priya about the <u class="gw-unsure"><span class="gw-was cue" data-until=".7">Hendley</span><span class="gw-now cue" data-at=".7">Henley</span><span class="gw-tick cue" data-at=".74" aria-hidden="true"></span></u> contract on Friday.</p>
-              <ul class="menu" data-at=".5" data-until=".7" aria-label="Which word did you say?"><li class="head">Which word?</li><li data-at=".6">Henley</li><li>Hendley</li></ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="scene gw-film" id="clipboard" data-chapter="Clipboard" data-scene="clipboard" data-loop="7200" aria-labelledby="clipboard-t">
+  <div class="wrap scene-in">
+    <div class="words">
+      <p class="eyebrow">Clipboard list &middot; Mac only</p>
+      <h2 id="clipboard-t">Every copy, one shortcut away.</h2>
+      <p class="line">On a Mac, open your recent copies with Fn+V or “Hey Ghost, clipboard”, and drag one into any app. Or click it to paste. New screenshots join the list too.</p>
+      <details class="more"><summary>More</summary><ul>
+        <li>Click Copy to put one back on your clipboard for later. A picture you drag out is also saved as an ordinary file for about 10 minutes.</li>
+        <li>Your newest 25 copies are kept for 24 hours, formatting and pictures included, even after a restart.</li>
+        <li>Another app takes your screenshots? Choose its folder in Settings &gt; Keyboard &gt; Add a folder's pictures to the clipboard list. It's off until you choose one.</li>
+        <li>The list stays on that Mac, locked with a key in your Keychain, and is never sent anywhere. Copies an app marks as private, such as passwords, are never kept.</li>
+        <li>No Fn key? Press Control+V.</li>
+      </ul></details>
+    </div>
+    <div class="stage" data-wash="indigo">
+      <span class="glow" aria-hidden="true"></span>
+      <div class="gw-col">
+        <span class="keys" aria-label="Fn plus V"><kbd data-at=".03" data-until=".14">Fn</kbd>+<kbd data-at=".05" data-until=".14">V</kbd></span>
+        <ul class="menu" data-at=".1" aria-label="Your recent copies"><li class="head">Recent copies</li><li>Screenshot, 10:42 AM</li><li>Meeting moved to 3 PM</li><li data-at=".4">Order 48213</li><li>See you at the station</li></ul>
+        <div class="window doc star" data-title="Mail">
+          <div class="body"><p>Hi Dana, here it is: <span class="cue" data-at=".55">Order 48213</span></p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="scene gw-film" id="fix" data-chapter="Fix and notes" data-scene="fix" data-loop="7200" data-way="quick" aria-labelledby="fix-t">
+  <span id="voice-notes" class="gw-anchor" aria-hidden="true"></span>
+  <div class="wrap scene-in">
+    <div class="words">
+      <p class="eyebrow">Fix, rewrite and voice notes</p>
+      <h2 id="fix-t">Make it better. Find it later.</h2>
+      <p class="line">Select text in any app to fix or rewrite it; nothing changes until you click Replace. Or record a voice note, play it back, and search what you said.</p>
+      <div class="chooser" role="group" aria-label="Fix text or keep a voice note">
+        <button type="button" class="chip" aria-pressed="true" data-way="quick">Quick fix</button>
+        <button type="button" class="chip" aria-pressed="false" data-way="ai" data-wash="violet">With AI</button>
+        <button type="button" class="chip" aria-pressed="false" data-way="voice">By voice</button>
+        <button type="button" class="chip" aria-pressed="false" data-way="note">Voice note</button>
+      </div>
+      <p class="gw-chipnote">AI rewrites use your own AI if you connect one, or Advanced mode's AI on Windows.</p>
+      <details class="more"><summary>More</summary>
+        <p>Fix spelling and grammar on any computer. With your own AI or Advanced mode, make it shorter or friendlier, or turn it into an email. On Windows, a small ghost appears beside what you select: pick Read aloud to hear it, or right-click the selection to bring the ghost back. The small ghost, rewriting by voice and Read aloud are Windows only for now.</p>
+        <p>Voice notes (beta): import recordings from your phone, too. Train My Ghost: fix the words it wasn't sure of, and your Ghost learns them for next time, in dictation too. Voice notes are coming soon for Mac.</p>
+      </details>
+    </div>
+    <div class="stage" data-wash="indigo">
+      <span class="glow" aria-hidden="true"></span>
+      <div class="gw-swap gw-fixnote">
+        <div class="gw-col gw-fixer">
+          <div class="window doc star" data-title="Notes">
+            <div class="body gw-swap">
+              <p class="cue gw-stack" data-until=".62"><span>sorry im running late, start the meeting without me</span><span class="gw-sel cue" data-at=".06" aria-hidden="true"><span>sorry im running late, start the meeting without me</span></span></p>
+              <div class="ways">
+                <p data-way="quick" class="type" data-from=".62" data-to=".88">Sorry, I'm running late. Start the meeting without me.</p>
+                <p data-way="ai" class="cue" data-at=".64">So sorry, I'm running a little late! Please start without me.</p>
+                <p data-way="voice" class="cue" data-at=".64">Running late. Start without me.</p>
+              </div>
+            </div>
+          </div>
+          <div class="gw-pop">
+            <span class="art ghost-small cue" data-at=".12" role="img" aria-label="Ghost Writer's small ghost, next to the selection"></span>
+            <div class="ways gw-pop-in">
+              <div data-way="quick"><ul class="menu" data-at=".22" data-until=".58" aria-label="Quick fixes menu"><li class="head">Quick fixes</li><li data-at=".38">Fix spelling and grammar</li><li>Fix spelling only</li></ul></div>
+              <div data-way="ai" class="gw-swap">
+                <ul class="menu" data-at=".18" data-until=".4" aria-label="Rewrite menu"><li class="head">Rewrite with AI</li><li>Make it shorter</li><li data-at=".29">Make it friendlier</li><li>Turn into an email</li></ul>
+                <div class="dialog" data-at=".42" data-until=".64"><p class="dialog-title">Make it friendlier</p><p>So sorry, I'm running a little late! Please start without me.</p><p class="dialog-row"><span class="ui-btn">Cancel</span><span class="ui-btn primary">Replace</span></p></div>
+              </div>
+              <div data-way="voice"><p class="gw-said cue" data-at=".24" data-until=".6">“Hey Ghost, make this shorter”</p></div>
             </div>
           </div>
         </div>
+        <div class="window star gw-note gw-noter" data-title="Voice notes">
+          <div class="body">
+            <p class="gw-note-head"><span class="gw-rec" aria-hidden="true"></span>Recording &middot; Monday</p>
+            <div class="gw-wave">
+              <svg class="wipe" data-from=".02" data-to=".22" viewBox="0 0 600 80" preserveAspectRatio="none" aria-hidden="true"><path d="M6 32 V48M18.5 19 V61M31 9 V71M43.5 6 V74M56 11 V69M68.5 22 V58M81 28 V52M93.5 18 V62M106 14 V66M118.5 17 V63M131 24 V56M143.5 30 V50M156 31 V49M168.5 30 V50M181 26 V54M193.5 34 V46M206 34 V46M218.5 30 V50M231 22 V58M243.5 12 V68M256 7 V73M268.5 10 V70M281 20 V60M293.5 29 V51M306 17 V63M318.5 11 V69M331 12 V68M343.5 19 V61M356 28 V52M368.5 29 V51M381 28 V52M393.5 36 V44M406 36 V44M418.5 26 V54M431 30 V50M443.5 25 V55M456 16 V64M468.5 10 V70M481 11 V69M493.5 19 V61M506 31 V49M518.5 18 V62M531 10 V70M543.5 9 V71M556 15 V65M568.5 25 V55M581 29 V51M593.5 24 V56"/></svg>
+              <span class="gw-head" aria-hidden="true"></span>
+            </div>
+            <p class="type" data-from=".25" data-to=".88">Call Priya about the Henley contract on Friday.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="scene gw-film" id="stats" data-chapter="Stats" data-scene="stats" data-play="1400" aria-labelledby="stats-t">
+  <div class="wrap scene-in">
+    <div class="words">
+      <p class="eyebrow">Your stats</p>
+      <h2 id="stats-t">See the hours you get back.</h2>
+      <p class="line">Your stats count your words, your speaking speed, and the time you saved compared with typing, plus your streaks and your best day.</p>
+      <details class="more"><summary>More</summary><ul>
+        <li>Time saved compares how long you talked with how long the same words take an average typist, at 40 words a minute.</li>
+        <li>Numbers only, never what you said. Reset them any time.</li>
+      </ul></details>
+    </div>
+    <div class="stage" data-wash="indigo">
+      <span class="glow" aria-hidden="true"></span>
+      <div class="gw-col">
+        <div class="window doc star" data-title="Your stats &middot; example">
+          <div class="body">
+            <div class="gw-nums">
+              <p><span class="count">12,480</span><small>words dictated</small></p>
+              <p><span class="count">142</span><small>words a minute</small></p>
+              <p><span class="count">3 h 44 min</span><small>time saved</small></p>
+              <p><span class="count">12</span><small>days in a row</small></p>
+            </div>
+            <ol class="calendar" aria-label="Days with dictation this month (example)">
+              <li></li><li class="on"></li><li class="on"></li><li></li><li class="on"></li><li class="on"></li><li></li>
+              <li class="on"></li><li class="on"></li><li class="on"></li><li></li><li class="on"></li><li></li><li></li>
+              <li class="on"></li><li></li><li class="on"></li><li class="on"></li><li class="on"></li><li class="on"></li><li class="on"></li>
+              <li class="on"></li><li class="on"></li><li class="on"></li><li class="on"></li><li class="on"></li><li class="on"></li><li class="on"></li>
+            </ol>
+          </div>
+        </div>
+        <p class="gw-small">Example numbers. Yours come from your own dictation.</p>
       </div>
     </div>
   </div>
@@ -334,10 +463,9 @@
   <div class="wrap scene-in">
     <div class="words">
       <p class="eyebrow">Your voice workspace</p>
-      <h2 id="workspace-t">The rest of your day, in one place.</h2>
-      <p class="line">Notes, to-dos and a calendar. Home arranged the way you work, with Quick note ready to pop out. On Windows, text read aloud. Your own AI, if you want it.</p>
+      <h2 id="workspace-t">Everything else, close at hand.</h2>
+      <p class="line">Home arranged the way you work, with Quick note ready to pop out. On Windows, text read aloud. Your own AI, if you want it.</p>
       <details class="more"><summary>More</summary><ul>
-        <li><b>Planner:</b> notes, to-do lists with due dates, repeats and reminders, and a calendar. "Hey Ghost, add milk to my groceries list."</li>
         <li><b>Home, your way:</b> add, move and size boxes, and pick what sits in Quick settings. Pop Quick note out and leave it anywhere on your screen, like a sticky note.</li>
         <li><b>Talk back and Read aloud (Windows only for now):</b> hear answers, reminders or any text you select, in a natural voice or Windows' voice.</li>
         <li><b>Your AI (beta):</b> connect an AI you've installed and signed into, with a switch for each area it may read. What you ask it, and what you let it read, is routed through its company.</li>
@@ -350,7 +478,7 @@
         <div class="window doc star" data-title="Ghost Writer">
           <div class="body">
             <ol class="build" data-from=".08" data-to=".9" aria-label="More in the app">
-              <li>Planner: notes, to-dos, calendar</li><li>Home, with a sticky note</li><li>Talk back and Read aloud</li><li>Your own AI, if you want it</li><li>Sync between your computers</li>
+              <li>Home, with a sticky note</li><li>Talk back and Read aloud</li><li>Your own AI, if you want it</li><li>Sync between your computers</li>
             </ol>
           </div>
         </div>
@@ -363,7 +491,7 @@
   <div class="wrap scene-in">
     <div class="words">
       <p class="eyebrow">Privacy, your way</p>
-      <h2 id="privacy-t">Keep it <em class="gw-em">on your computer</em>, or bring in your AI.</h2>
+      <h2 id="privacy-t">Keep it on your computer, or bring in your AI.</h2>
       <p class="line">Your voice becomes text on your computer, so dictation works offline. Connect an AI when you want more help, and choose what it can see.</p>
       <details class="more"><summary>More</summary><ul>
         <li>Dictation works with Wi-Fi off, for up to 3 days between key checks.</li>
@@ -795,7 +923,7 @@
 <script src="/assets/scenes.9251fdd171.js" defer></script>
 <script src="/assets/motion.9c7dc568f1.js" defer></script>
 <script src="/assets/request.4b66f7353a.js" defer></script>
-<script src="/assets/gw.1b44c8f0d3.js" defer></script>
+<script src="/assets/gw.be771f34f7.js" defer></script>
 
 </body>
 </html>
