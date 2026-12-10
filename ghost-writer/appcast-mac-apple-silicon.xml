@@ -4,19 +4,19 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Ghost Writer</title>
         <item>
-            <title>7.3.0</title>
-            <pubDate>Thu, 10 Dec 2026 01:22:37 -0500</pubDate>
-            <sparkle:version>7.3.0</sparkle:version>
-            <sparkle:shortVersionString>7.3.0</sparkle:shortVersionString>
+            <title>7.3.1</title>
+            <pubDate>Thu, 10 Dec 2026 16:36:53 -0500</pubDate>
+            <sparkle:version>7.3.1</sparkle:version>
+            <sparkle:shortVersionString>7.3.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure sparkle:edSignature="Kwik4MzPuWcVsFhwhtmGnbrUas6Ij4rF14ivRQXr07gXSjT/ZYetKvsrRXOOgErjp8shLfJQZBrPXD/xWuGdDA==" url="https://github.com/getghostwriter/getghostwriter.github.io/releases/download/mac-v7.3.0/Ghost-Writer-7.3.0-mac-apple-silicon.zip" length="498916343" type="application/octet-stream"></enclosure>
+            <enclosure sparkle:edSignature="UIF8YCdnOQHod9h8b7lsEYxHqaHm5nc0m57gnZmqQC8hTPXJcRyMCzfSAjGu1hdF0DiMUpVQwaKhO4+wUaUJBw==" url="https://github.com/getghostwriter/getghostwriter.github.io/releases/download/mac-v7.3.1/Ghost-Writer-7.3.1-mac-apple-silicon.zip" length="509191685" type="application/octet-stream"></enclosure>
             <sparkle:deltas>
-                <enclosure sparkle:edSignature="wIFjuvNubN5khrnh4zKmb5pBpXfc45mffvbDDsXg43Z9GkpogECDWKQUskvsSo3JG8xeb4VYEJeeqCAHeuRaDA==" url="https://github.com/getghostwriter/getghostwriter.github.io/releases/download/mac-v7.3.0/Ghost-Writer-7.3.0-mac-apple-silicon-from-7.2.9.delta" sparkle:deltaFrom="7.2.9" length="10757962" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976336" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk"></enclosure>
+                <enclosure sparkle:edSignature="s7a7/p33XEyYE9ILWZuhfD5RAl3jkk+PZxP+QTnz0aCC0gAO6bd69onrh+b+0nQ4pYi0lWrHYZTKdRXuzWG1BQ==" url="https://github.com/getghostwriter/getghostwriter.github.io/releases/download/mac-v7.3.1/Ghost-Writer-7.3.1-mac-apple-silicon-from-7.3.0.delta" sparkle:deltaFrom="7.3.0" length="11175030" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976336" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk"></enclosure>
             </sparkle:deltas>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: HvDRX/iLGnWMQFOZweei+bpBRtG9FiLnx88ZgE6reGxkj3Kpd2kPE3NbC8aoR162c71uuLvND3L0oMZtoE0ICA==
+edSignature: EDhB1ZFFj0kB6F0zG2pQp1MK5DiQSGg2zS07GJuUX5hoj5t6WY29Lqm3ytkzgwTwRU0zzR1ma+Xc8NeV9J2XBA==
 length: 1715
 -->
