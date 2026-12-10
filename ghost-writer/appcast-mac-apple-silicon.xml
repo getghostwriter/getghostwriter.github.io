@@ -4,16 +4,19 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Ghost Writer</title>
         <item>
-            <title>7.2.9</title>
-            <pubDate>Thu, 03 Dec 2026 18:51:33 -0500</pubDate>
-            <sparkle:version>7.2.9</sparkle:version>
-            <sparkle:shortVersionString>7.2.9</sparkle:shortVersionString>
+            <title>7.3.0</title>
+            <pubDate>Thu, 10 Dec 2026 01:22:37 -0500</pubDate>
+            <sparkle:version>7.3.0</sparkle:version>
+            <sparkle:shortVersionString>7.3.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure sparkle:edSignature="DJY0Xp4Tq+cSE0cByWrWhyAD5Xt2LxGohqnTmP6baHt/lJxFEckUsC2cuprQ7gzNTh7+hcSIWMJo0caC6B1mCA==" url="https://github.com/getghostwriter/getghostwriter.github.io/releases/download/mac-v7.2.9/Ghost-Writer-7.2.9-mac-apple-silicon.zip" length="498219991" type="application/octet-stream"></enclosure>
+            <enclosure sparkle:edSignature="Kwik4MzPuWcVsFhwhtmGnbrUas6Ij4rF14ivRQXr07gXSjT/ZYetKvsrRXOOgErjp8shLfJQZBrPXD/xWuGdDA==" url="https://github.com/getghostwriter/getghostwriter.github.io/releases/download/mac-v7.3.0/Ghost-Writer-7.3.0-mac-apple-silicon.zip" length="498916343" type="application/octet-stream"></enclosure>
+            <sparkle:deltas>
+                <enclosure sparkle:edSignature="wIFjuvNubN5khrnh4zKmb5pBpXfc45mffvbDDsXg43Z9GkpogECDWKQUskvsSo3JG8xeb4VYEJeeqCAHeuRaDA==" url="https://github.com/getghostwriter/getghostwriter.github.io/releases/download/mac-v7.3.0/Ghost-Writer-7.3.0-mac-apple-silicon-from-7.2.9.delta" sparkle:deltaFrom="7.2.9" length="10757962" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976336" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk"></enclosure>
+            </sparkle:deltas>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: dbkuPOHQRLLWvt9y+W81R/X2UKuiFzoBWfNpxXcxHYqMS36s3YjVMVzSdyYNqSeuX7GccOU3RBqRJodGcUoRDA==
-length: 1178
+edSignature: HvDRX/iLGnWMQFOZweei+bpBRtG9FiLnx88ZgE6reGxkj3Kpd2kPE3NbC8aoR162c71uuLvND3L0oMZtoE0ICA==
+length: 1715
 -->
