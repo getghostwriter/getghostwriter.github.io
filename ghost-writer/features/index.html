@@ -22,10 +22,10 @@
 <link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
 <link rel="preload" href="/assets/fonts/GrenzeGotisch-Site.woff" as="font" type="font/woff" crossorigin>
-<link rel="stylesheet" href="/assets/site.de11d3302b.css">
+<link rel="stylesheet" href="/assets/site.d8324ba4b4.css">
 <link rel="stylesheet" href="/assets/scenes.f41ef55be4.css">
 <link rel="stylesheet" href="/assets/request.55162ab120.css">
-<link rel="stylesheet" href="/assets/gw.b953e1be8c.css">
+<link rel="stylesheet" href="/assets/gw.474564e20e.css">
 <link rel="stylesheet" href="/assets/reel.7d6d52c65d.css">
 <script src="/assets/head.3d74d729cb.js"></script><!-- theme, old-link forwarding, intro flag: runs before the page paints (no defer) -->
 <script type="application/ld+json">
@@ -152,7 +152,7 @@
         <a class="reel-frame" href="#stats" draggable="false"><span class="reel-cap"><b>13</b>Your stats</span>
           <span class="reel-pv cue" data-at=".68" aria-hidden="true"><span class="reel-m-num">12,480</span><span class="reel-m-sub">words dictated</span><span class="reel-m-cal"></span></span></a>
         <a class="reel-frame" href="#sync" draggable="false"><span class="reel-cap"><b>14</b>Sync</span>
-          <span class="reel-pv cue" data-at=".73" aria-hidden="true"><span class="reel-m-row">Keep stats in step<i class="reel-m-sw on"></i></span><span class="reel-m-sub">Locked on your PC first</span></span></a>
+          <span class="reel-pv cue" data-at=".73" aria-hidden="true"><span class="reel-m-row">Keep my PCs in step<i class="reel-m-sw on"></i></span><span class="reel-m-sub">Locked with your key</span></span></a>
         <a class="reel-frame" href="#settings" draggable="false"><span class="reel-cap"><b>15</b>Settings</span>
           <span class="reel-pv cue" data-at=".79" aria-hidden="true"><span class="reel-m-box">talk</span><span class="reel-m-row">Talk back to me<i class="reel-m-sw on"></i></span></span></a>
         <a class="reel-frame" href="#modes" draggable="false"><span class="reel-cap"><b>16</b>Standard and Advanced</span>
@@ -290,7 +290,7 @@
   </div>
 </section>
 
-<!-- F4 Rewrite: selection, the small ghost, the menu (or your voice), the result, Replace -->
+<!-- F4 Rewrite: selection, the small ghost, the menu, the result, Replace -->
 <section class="scene flip" id="rewrite" data-chapter="Rewrite" data-scene="rewrite" data-loop="6000" data-way="quick" aria-labelledby="rewrite-t">
   <div class="wrap scene-in">
     <div class="words">
@@ -300,15 +300,13 @@
       <div class="chooser" role="group" aria-label="Ways to fix and rewrite">
         <button type="button" class="chip" aria-pressed="true" data-way="quick">Quick fix</button>
         <button type="button" class="chip" aria-pressed="false" data-way="ai">With AI</button>
-        <button type="button" class="chip" aria-pressed="false" data-way="voice">By voice</button>
       </div>
       <details class="more"><summary>More</summary><ul>
         <li><b>Quick fixes on any computer:</b> spelling and grammar, more formal and letter case, right away and without AI.</li>
         <li><b>Rewrite with AI:</b> improve it, make it shorter, friendlier or more formal, turn it into an email or meeting notes, or summarize it. It uses your own AI when you've connected one, in Standard mode too, or Advanced mode's AI, on Windows for now. With your own AI, the text you pick is routed through its company.</li>
-        <li><b>By voice:</b> select text and say "Hey Ghost, make this shorter".</li>
         <li><b>Read aloud:</b> pick Read aloud on the ghost's menu, or say "Hey Ghost, read this".</li>
         <li><b>You decide:</b> you see the result first; your text changes only when you click Replace.</li>
-        <li><b>Windows only for now:</b> the ghost beside selected text, rewriting by voice and Read aloud. Right-click the selected text to bring the ghost back. Ctrl+right-click opens its menu.</li>
+        <li><b>Windows only for now:</b> the ghost beside selected text and Read aloud. Right-click the selected text to bring the ghost back. Ctrl+right-click opens its menu.</li>
       </ul></details>
     </div>
     <div class="stage" data-wash="indigo">
@@ -317,7 +315,6 @@
         <div class="window doc" data-title="Notes"><div class="body reel-rw-body"><div class="ways">
           <p class="reel-swap" data-way="quick"><span class="reel-old">Their sending the report tomorow, can you check it?</span><span class="reel-new">They're sending the report tomorrow. Can you check it?</span></p>
           <p class="reel-swap" data-way="ai"><span class="reel-old">I wanted to let you know that the meeting has been moved to Thursday afternoon instead.</span><span class="reel-new">The meeting is now on Thursday afternoon.</span></p>
-          <p class="reel-swap" data-way="voice"><span class="reel-old">I wanted to let you know that the meeting has been moved to Thursday afternoon instead.</span><span class="reel-new">The meeting is now on Thursday afternoon.</span></p>
         </div>
           <span class="reel-rw-ghost cue" data-at=".15" data-until=".84" aria-hidden="true"><span class="art ghost-small"></span></span>
         </div></div>
@@ -329,12 +326,10 @@
             <ul class="menu" data-way="ai" data-at=".24" data-until=".5" aria-label="Rewrite with AI menu">
               <li class="head">Rewrite with AI</li><li data-at=".36">Make it shorter</li><li>Make it friendlier</li><li>Turn into an email</li><li>Summarize</li>
             </ul>
-            <p class="reel-cmd cue" data-way="voice" data-at=".24" data-until=".5">“Hey Ghost, make this shorter”</p>
           </div>
           <div class="ways">
             <div class="dialog" data-way="quick" data-at=".52"><p class="dialog-title">Result</p><p>They're sending the report tomorrow. Can you check it?</p><p class="dialog-row"><span class="ui-btn">Cancel</span><span class="ui-btn primary reel-press">Replace</span></p></div>
             <div class="dialog" data-way="ai" data-at=".52"><p class="dialog-title">Result</p><p>The meeting is now on Thursday afternoon.</p><p class="dialog-row"><span class="ui-btn">Cancel</span><span class="ui-btn primary reel-press">Replace</span></p></div>
-            <div class="dialog" data-way="voice" data-at=".52"><p class="dialog-title">Result</p><p>The meeting is now on Thursday afternoon.</p><p class="dialog-row"><span class="ui-btn">Cancel</span><span class="ui-btn primary reel-press">Replace</span></p></div>
           </div>
         </div>
       </div>
@@ -744,7 +739,7 @@
       <details class="more"><summary>More</summary><ul>
         <li>Words dictated, how fast you speak, time saved, streaks and an activity calendar. Numbers only, never what you said, and you can reset them any time.</li>
         <li><b>Any time range:</b> all time, the last 24 hours, 7, 30 or 90 days, or days you pick. It remembers your choice.</li>
-        <li><b>Kept on your computer,</b> unless you turn on Keep stats in step on my PCs (<a href="#sync">see Sync</a>).</li>
+        <li><b>Kept on your computer,</b> unless you turn on Keep my PCs in step (<a href="#sync">see Sync</a>).</li>
       </ul></details>
     </div>
     <div class="stage" data-wash="indigo">
@@ -767,7 +762,7 @@
   </div>
 </section>
 
-<!-- F14 Sync between your PCs: Move my data (only when you press Send) and Keep stats in step (only while it's on) -->
+<!-- F14 Sync between your PCs: Move my data (only when you press Send) and Keep my PCs in step (only while it's on) -->
 <section class="scene flip" id="sync" data-chapter="Sync" data-scene="sync" data-play="1400" data-way="move" aria-labelledby="sync-t">
   <div class="wrap scene-in">
     <div class="words">
@@ -776,12 +771,11 @@
       <p class="line">Keep your words, notes and lists the same on every computer on your key, a Mac included. On Windows, press Send and Move my data takes a copy to your other PC.</p>
       <div class="chooser" role="group" aria-label="Ways to sync">
         <button type="button" class="chip" aria-pressed="true" data-way="move">Move my data</button>
-        <button type="button" class="chip" aria-pressed="false" data-way="stats">Keep stats in step</button>
+        <button type="button" class="chip" aria-pressed="false" data-way="step">Keep my PCs in step</button>
       </div>
       <details class="more"><summary>More</summary><ul>
         <li><b>Move my data (Windows only for now):</b> only when you press Send. Your notes, to-do lists, words, stats and settings are locked with a code; type it on your other PC within 15 minutes. No internet? Save to a file instead (Settings &gt; General).</li>
-        <li><b>Keep stats in step on my PCs:</b> only while that switch is on, one end-to-end encrypted stats snapshot per computer, so every computer on the key shows the same stat board, a Mac included. Switch it off and the snapshot is deleted. While Keep my PCs in step is on too, your stats are also locked with your access key.</li>
-        <li><b>Keep my PCs in step:</b> only while that switch is on (off unless you turn it on, on each computer). Your words, fixes, voice commands, notes, to-do lists, reminders and shared settings are kept on our server, locked with your key, so each computer has the same. A Mac on the key joins, and keeps its own shortcuts, Home layout and Quick settings. Never your voice, recordings or past dictations.</li>
+        <li><b>Keep my PCs in step:</b> only while that switch is on (off unless you turn it on, on each computer). Your words, fixes, voice commands, notes, to-do lists, reminders, stats and shared settings are kept on our server, locked with your key, so each computer has the same. When your last computer switches it off, the copy on our server is deleted. A Mac on the key joins and keeps its own Home layout and Quick settings. Your own shortcuts carry over Mac to Mac and PC to PC, never between a Mac and a PC. Never your voice, recordings or past dictations.</li>
       </ul></details>
     </div>
     <div class="stage" data-wash="indigo">
@@ -794,11 +788,11 @@
             <li>Notes, words, stats and settings</li><li>Locked with a code</li><li>Get it on your other PC within 15 minutes</li>
           </ol>
         </div>
-        <div data-way="stats">
-          <p class="reel-badge on">Keep stats in step</p>
+        <div data-way="step">
+          <p class="reel-badge on">Keep my PCs in step</p>
           <p class="reel-mode-h">Only while the switch is on</p>
           <ol class="build" data-from=".1" data-to=".9">
-            <li>One stat board for all your PCs</li><li>Locked on your PC first</li><li>Deleted when you switch it off</li>
+            <li>Words, notes, lists, stats and settings</li><li>Locked with your key</li><li>The same on every computer</li>
           </ol>
         </div>
       </div></div></div>
@@ -1034,17 +1028,14 @@
     <ol class="ask-walk">
       <li class="ask-step">
         <p class="ask-key"><b>Good to know first:</b> your Mac blocks Ghost Writer the first time you open it. To allow it, <b>you open System Settings yourself</b> and click <b>Open Anyway</b>. It takes about a minute and you do it once. These steps show every click.</p>
-        <p>Ghost Writer 7.2.9 for Mac opens with an access key. No key yet? <a href="/ghost-writer/#request" class="ask-request">Request one first</a>: it arrives by email.</p>
+        <p>Ghost Writer 7.3.0 for Mac opens with an access key. No key yet? <a href="/ghost-writer/#request" class="ask-request">Request one first</a>: it arrives by email.</p>
         <p class="ask-group">Step 1: get the download</p>
-        <h3 tabindex="-1">Choose your Mac and download</h3>
-        <p><b>Which Mac do I have?</b> Apple menu &rsaquo; About This Mac: "Chip: Apple M&hellip;" means Apple silicon; a "Processor" line that names Intel means Intel.</p>
+        <h3 tabindex="-1">Download Ghost Writer</h3>
         <div class="row ask-mac">
-          <a class="button ask-mac-go" href="https://github.com/getghostwriter/getghostwriter.github.io/releases/download/mac-v7.2.9/Ghost-Writer-7.2.9-mac-apple-silicon.dmg">Download for Apple silicon (441&nbsp;MB)</a>
-          <a class="button ask-mac-go" href="https://github.com/getghostwriter/getghostwriter.github.io/releases/download/mac-v7.2.9/Ghost-Writer-7.2.9-mac-intel.dmg">Download for Intel (453&nbsp;MB,&nbsp;untested)</a>
+          <a class="button ask-mac-go" href="https://github.com/getghostwriter/getghostwriter.github.io/releases/download/mac-v7.3.0/Ghost-Writer-7.3.0-mac-apple-silicon.dmg">Download for Mac (442&nbsp;MB)</a>
         </div>
-        <p class="ask-fine">For macOS 14 or newer. Keep this window open: the steps stay here while it downloads.</p>
-        <p class="ask-fine"><b>The Intel version is untested:</b> it hasn't been tried on an Intel Mac yet. The Apple silicon version has been tried on a Mac with Apple silicon.</p>
-        <p class="ask-fine">Ghost Writer for Mac includes FFmpeg (LGPL 2.1): <a href="https://github.com/getghostwriter/getghostwriter.github.io/releases/download/mac-v7.2.9/Ghost-Writer-7.2.9-mac-ffmpeg-source.tar">FFmpeg source code</a>.</p>
+        <p class="ask-fine">For a Mac with Apple silicon (M1 or newer) and macOS 14 or newer. Keep this window open: the steps stay here while it downloads.</p>
+        <p class="ask-fine">Ghost Writer for Mac includes FFmpeg (LGPL 2.1): <a href="https://github.com/getghostwriter/getghostwriter.github.io/releases/download/mac-v7.3.0/Ghost-Writer-7.3.0-mac-ffmpeg-source.tar">FFmpeg source code</a>.</p>
       </li>
       <li class="ask-step">
         <p class="ask-group">Step 2: install it</p>
@@ -1260,7 +1251,7 @@
   </div>
 </dialog>
 
-<script src="/assets/site.37c8e52c6f.js" defer></script>
+<script src="/assets/site.a22971e43a.js" defer></script>
 <script src="/assets/logo.69c41a8c63.js" defer></script>
 <script src="/assets/stars.a0bbfb7dac.js" defer></script>
 <script src="/assets/frame.b7f0a42eb2.js" defer></script>
