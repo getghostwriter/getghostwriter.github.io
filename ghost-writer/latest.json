@@ -1,13 +1,13 @@
 {
  "app": "ghost-writer",
  "full": {
-  "sha256": "1cf587394cfce41d2864b395cee7624f658db804c2cb494361fef8a456581f2a",
-  "size": 490975272,
-  "url": "https://github.com/getghostwriter/getghostwriter.github.io/releases/download/v7.2.9/Ghost-Writer-Setup.exe"
+  "sha256": "64b9c69d016f05406665d924c93b371a7f5e94d5e109a1f69388e287684af698",
+  "size": 474014847,
+  "url": "https://github.com/getghostwriter/getghostwriter.github.io/releases/download/v7.3.0/Ghost-Writer-Setup.exe"
  },
- "issued": 1796350867,
+ "issued": 1796935947,
  "kind": "update-manifest",
- "notes": "Dictations keep repeated words, and Mac voice commands cover more.",
- "signature": "IOiu+scSnMxN5HMZ2jW9OdEvxPxe1fa53OxcTgP+qfZ/jbJ0i5zXxh6kMuBLT70YIb3sLWN/VC/HyVs2WeJyDw==",
- "version": "7.2.9"
+ "notes": "A guided tour of the app, and other sound turns down while you dictate.",
+ "signature": "r156uJbcq9pdyz2tdJGW2I3ZXmN3H4fhgfgcCRQ/BYEPGUuK/u/M1SiOjR6ptYeAyNZbdkx2aw43FZtWa5icAg==",
+ "version": "7.3.0"
 }
