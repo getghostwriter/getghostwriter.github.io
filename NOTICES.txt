@@ -120,23 +120,15 @@ Python (Python Software Foundation) - PSF License Agreement
 Pillow - MIT-CMU (HPND) License        https://github.com/python-pillow/Pillow
 NumPy - BSD 3-Clause License           https://numpy.org/
 PyAV - BSD 3-Clause License            https://github.com/PyAV-Org/PyAV
-  On Windows, PyAV includes the FFmpeg 9.0.2 libraries built by the PyAV project
-  (https://github.com/PyAV-Org/pyav-ffmpeg), licensed under the GNU LGPL version 3 or later,
-  with two video encoders, x264 and x265, licensed under the GNU GPL version 2 or later.
-  Ghost Writer uses FFmpeg only for sound and never uses those two encoders. They come with
-  the other libraries this FFmpeg build loads (dav1d, libvpx, SVT-AV1, libvmaf, libvpl, libwebp,
-  libopus, zlib, libiconv and the MinGW-w64 GCC runtime), each under its own open-source license.
-  All are shipped as the PyAV project distributes them, as separate DLL files in
-  python\Lib\site-packages\av.libs, and can be replaced with your own build. Source code:
-  https://ffmpeg.org/download.html, https://www.videolan.org/developers/x264.html and
-  https://www.videolan.org/developers/x265.html
-  On a Mac, the FFmpeg libraries are version 9.0.2, licensed under the GNU LGPL version 2.1
-  or later. Ghost Media Works built them from unmodified source, for sound only and without
-  any GPL part. They are separate files inside the app, in
-  Contents/Resources/engine/python/lib/python3.12/site-packages/av/.dylibs, and can be
-  replaced with your own build. Its libavcodec library includes libopus 1.6.1 (BSD 3-Clause
-  License; Copyright Xiph.Org Foundation and others).
-  The license texts are in av-19.0.2+lgpl.dist-info/licenses, beside the av folder.
+  PyAV includes the FFmpeg 9.0.2 libraries, licensed under the GNU LGPL version 2.1 or later.
+  Ghost Media Works built them from unmodified source, for sound only and without any GPL
+  part. They are separate files that can be replaced with your own build: on Windows, the
+  DLL files in python\Lib\site-packages\av.libs; on a Mac, the files inside the app in
+  Contents/Resources/engine/python/lib/python3.12/site-packages/av/.dylibs. Its libavcodec
+  library includes libopus 1.6.1 (BSD 3-Clause License; Copyright Xiph.Org Foundation and
+  others). FFmpeg's source code: https://ffmpeg.org/releases/ffmpeg-9.0.2.tar.xz
+  The license texts and how it was built are in av-19.0.2+lgpl.dist-info/licenses, beside the
+  av folder.
 sounddevice - MIT License, with PortAudio (MIT License)   https://github.com/spatialaudio/python-sounddevice
 PyAudioWPatch (S0D3S) - Apache License 2.0; PortAudio (MIT License), with WASAPI speaker loopback support
   https://github.com/s0d3s/PyAudioWPatch
