@@ -139,6 +139,9 @@ pywebrtc-audio - Apache License 2.0; bindings for WebRTC echo cancellation and n
   Also inside it: Ooura FFT (Takuya Ooura; free for any use), Abseil (the Abseil Authors, Apache License 2.0)
   and JsonCpp (Baptiste Lepilleur, MIT License). The full notices, WebRTC's BSD text included, are in the
   package's own LICENSE file (its .dist-info folder).
+Microsoft AEC-Challenge baseline model (Microsoft Corporation) - MIT License
+  https://github.com/microsoft/AEC-Challenge
+  Local neural acoustic echo cancellation model (src\ghostwriter\assets\neural-aec.onnx), run on ONNX Runtime.
 comtypes - MIT License                  https://github.com/enthought/comtypes
 tokenizers, huggingface_hub - Apache License 2.0 (Hugging Face)
   https://github.com/huggingface
