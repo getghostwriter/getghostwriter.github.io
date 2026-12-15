@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ghost Media Hub source code: FFmpeg and other open-source parts</title>
+<meta name="description" content="The source code of the GPL and LGPL programs Ghost Media Hub includes, such as FFmpeg, for each released version, from Ghost Media Works.">
+<link rel="canonical" href="https://ghostmediaworks.com/media-hub/source/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ghost Media Works">
+<meta property="og:title" content="Ghost Media Hub: source code of its open-source parts">
+<meta property="og:description" content="The source code of the GPL and LGPL programs Ghost Media Hub includes, such as FFmpeg, for each released version, from Ghost Media Works.">
+<meta property="og:url" content="https://ghostmediaworks.com/media-hub/source/">
+<meta property="og:image" content="https://ghostmediaworks.com/assets/social-company.bc4fed3a75.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Ghost Media Works: apps that work for you.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#040508">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/icons/favicon-32.png">
+<link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="preload" href="/assets/fonts/GrenzeGotisch-Site.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="/assets/site.5fc882dcbb.css">
+<link rel="stylesheet" href="/assets/scenes.f41ef55be4.css">
+<link rel="stylesheet" href="/assets/request.55162ab120.css">
+<script src="/assets/head.3d74d729cb.js"></script><!-- theme, old-link forwarding, intro flag: runs before the page paints (no defer) -->
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://ghostmediaworks.com/#org",
+   "name": "Ghost Media Works",
+   "alternateName": [
+    "Ghost Media",
+    "GhostMediaWorks"
+   ],
+   "url": "https://ghostmediaworks.com/",
+   "logo": "https://ghostmediaworks.com/assets/icons/icon-512.png",
+   "email": "support@ghostmediaworks.com",
+   "founder": {
+    "@id": "https://ghostmediaworks.com/#ghost"
+   },
+   "sameAs": [
+    "https://www.instagram.com/ghost_1krr/"
+   ]
+  },
+  {
+   "@type": "Person",
+   "@id": "https://ghostmediaworks.com/#ghost",
+   "name": "Ghost",
+   "alternateName": [
+    "Ghost 1kRR",
+    "ghost_1krr"
+   ],
+   "jobTitle": "Founder",
+   "sameAs": [
+    "https://www.instagram.com/ghost_1krr/"
+   ]
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://ghostmediaworks.com/#site",
+   "url": "https://ghostmediaworks.com/",
+   "name": "Ghost Media Works",
+   "alternateName": "Ghost Media",
+   "publisher": {
+    "@id": "https://ghostmediaworks.com/#org"
+   }
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap inner">
+    <a class="brand lg" href="/" aria-label="Ghost Media Works home">
+      <span class="lg-press" aria-hidden="true"><span class="lg-sway">
+        <span class="lg-orb"><span class="lg-halo"></span><span class="ghost-art"><span class="ghost"></span><span class="floor"></span></span></span>
+        <span class="lg-col"><span class="lg-w"><span class="lg-l">G</span><span class="lg-l">H</span><span class="lg-l">O</span><span class="lg-l">S</span><span class="lg-l">T</span></span><span class="lg-mw"><span>m</span><span>e</span><span>d</span><span>i</span><span>a</span><span class="lg-sp"></span><span>w</span><span>o</span><span>r</span><span>k</span><span>s</span></span>
+          <span class="lg-spec"><span class="lg-w"><span class="lg-l">G</span><span class="lg-l">H</span><span class="lg-l">O</span><span class="lg-l">S</span><span class="lg-l">T</span></span><span class="lg-mw"><span>m</span><span>e</span><span>d</span><span>i</span><span>a</span><span class="lg-sp"></span><span>w</span><span>o</span><span>r</span><span>k</span><span>s</span></span></span></span>
+      </span></span>
+    </a>
+    <nav class="main-nav" aria-label="Main">
+      <span class="product-switch" role="group" aria-label="Our apps">
+        <a href="/ghost-writer/" data-nav="ghost-writer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21"/></svg>Ghost Writer</a>
+        <a href="/media-hub/" data-nav="media-hub" aria-current="page"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M10 9.2v5.6l4.8-2.8z"/></svg>Ghost Media Hub</a>
+        <a href="/mouse-commander/" data-nav="mouse-commander"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="7" y="3" width="10" height="18" rx="5"/><path d="M12 7v3.5"/></svg>Mouse Commander</a>
+      </span>
+      <a class="nav-plain" href="/about/" data-nav="about">About</a>
+    </nav>
+    <a class="button small header-cta" href="/media-hub/#request">Get access</a>
+    <button class="theme-button header-theme" id="theme" type="button" data-theme-button aria-label="Theme: dark. Click to change.">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg>
+    </button>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+<!-- Media Hub's written source offer (its project's scripts/notices/source-offer.txt names this address; the app shows
+     it in Settings > About > Open-source licenses). Each Mac archive is a file of Media Hub's GitHub release
+     mac-v<version> (its release.mjs publish uploads it; publish_site.py refuses a link to a file that isn't up). -->
+<div class="wrap">
+  <article class="legal">
+    <h1>Ghost Media Hub: source code</h1>
+    <p>The FFmpeg programs that come with Ghost Media Hub for Windows and Mac are licensed under the GNU General Public License, version 3 or later. The Python packages OpenCV and PyAV in its helper carry their own FFmpeg libraries (OpenCV's under the GPL, version 3 or later; PyAV's under the GNU Lesser General Public License, version 3 or later, with x264 and x265 under the GPL, version 2 or later).</p>
+    <p>You may copy, change and share these programs under those licenses. Ghost Media Works offers the complete corresponding source code of every GPL and LGPL program and library it distributes with Ghost Media Hub, for each released version, here, next to each download, for at least three years after we last distribute that version, at no charge beyond the download.</p>
+    <h2>Source archives</h2>
+    <ul>
+
+      <li><b>Ghost Media Hub 1.0.0 for Mac:</b> <a href="https://github.com/getghostwriter/ghost-media-hub/releases/download/mac-v1.0.0/Ghost-Media-Hub-1.0.0-mac-ffmpeg-source.tar">FFmpeg source archive</a> (.tar). It holds the FFmpeg 9.1 source, the source of every library our build uses, the build script, our patch and our build steps, and the FFmpeg sources of the OpenCV and PyAV packages.</li>
+
+      <li><b>Ghost Media Hub 0.4.4 for Windows:</b> <a href="https://github.com/getghostwriter/ghost-media-hub/releases/download/v0.4.4/Ghost-Media-Hub-0.4.4-windows-ffmpeg-source.tar">FFmpeg source archive</a> (.tar). It holds the FFmpeg 9.0.2 source and the configuration and library sources of the build we ship.</li>
+    </ul>
+    <h2>Licenses and notices</h2>
+    <p>The full list of open-source parts in Ghost Media Hub, with their licenses and the license texts, is in the app: <b>Settings &rsaquo; About &rsaquo; Open-source licenses</b>. Those parts stay under their own licenses, and nothing in our <a href="/terms.html">Terms of use</a> takes away any right those licenses give you.</p>
+    <p><a href="/media-hub/#download">Back to the downloads</a></p>
+  </article>
+</div>
+
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-top">
+      <p class="lg lg-still"><span class="visually-hidden">Ghost Media Works</span><span class="lg-press" aria-hidden="true"><span class="lg-sway">
+            <span class="lg-orb"><span class="lg-halo"></span><span class="ghost-art"><span class="ghost"></span><span class="floor"></span></span></span>
+            <span class="lg-col"><span class="lg-w"><span class="lg-l">G</span><span class="lg-l">H</span><span class="lg-l">O</span><span class="lg-l">S</span><span class="lg-l">T</span></span><span class="lg-mw"><span>m</span><span>e</span><span>d</span><span>i</span><span>a</span><span class="lg-sp"></span><span>w</span><span>o</span><span>r</span><span>k</span><span>s</span></span></span>
+          </span></span></p>
+      <a class="button foot-cta" href="/ghost-writer/#request">Get access</a>
+    </div>
+    <nav class="foot-cols" aria-label="Footer">
+      <div class="foot-col"><p class="foot-h">Ghost Writer</p><ul>
+        <li><a href="/ghost-writer/">Overview</a></li><li><a href="/ghost-writer/features/">Features</a></li>
+        <li><a href="/ghost-writer/help/">Install and help</a></li><li><a href="/ghost-writer/changelog/">What's new</a></li>
+        <li><a href="/ghost-writer/#request">Request access</a></li></ul></div>
+      <div class="foot-col"><p class="foot-h">Company</p><ul>
+        <li><a href="/media-hub/">Ghost Media Hub</a></li><li><a href="/mouse-commander/">Mouse Commander</a></li><li><a href="/about/">About</a></li><li><a href="/press/">Press kit</a></li>
+        <li><a href="https://www.instagram.com/ghost_1krr/" rel="noopener">Instagram</a></li></ul></div>
+      <div class="foot-col"><p class="foot-h">Support</p><ul>
+        <li><a href="mailto:support@ghostmediaworks.com">support@ghostmediaworks.com</a></li><li><a href="https://github.com/getghostwriter/getghostwriter.github.io/issues">Feedback and bugs</a></li></ul></div>
+    </nav>
+    <p class="foot-legal">
+      <span>&copy; 2026 Ghost Media Works</span><a href="/terms.html">Terms of use</a><a href="/privacy.html">Privacy</a><a href="/NOTICES.txt">Open-source notices</a><a href="/about/#accessibility">Accessibility</a>
+      <span>No ads, no analytics scripts or cookies.</span>
+    </p>
+  </div>
+</footer>
+<dialog class="rq" id="request-dialog" aria-labelledby="rq-title">
+  <div class="rq-inside">
+    <button class="rq-close" type="button" aria-label="Close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12"/><path d="M18 6L6 18"/></svg></button>
+    <div class="rq-dots" aria-hidden="true"><i></i><i></i></div>
+    <h2 id="rq-title">Request access</h2>
+    <p class="rq-intro"><span class="rq-stepno">Step 1 of 2.</span> Ghost Writer is in beta, by invitation. We read every request and email you a key, usually within a few days.</p>
+    <div class="rq-slot"><div class="rq-box">
+      <form class="request-form" id="request-form" data-server="https://ghost-writer-access.ghostrepublic.workers.dev" novalidate>
+        <div class="rq-step rq-step1">
+        <label>Your name<input name="name" autocomplete="name" maxlength="80" required aria-describedby="request-result"></label>
+        <label>Your email <span class="hint">Your key is sent here.</span><input name="contact" type="email" autocomplete="email" maxlength="120" required aria-describedby="request-result"></label>
+        <fieldset class="rq-apps"><legend>Which app? <span class="hint">One key can open both.</span></legend>
+          <label class="tick"><input type="checkbox" name="apps" value="gw" checked><span>Ghost Writer</span></label>
+          <label class="tick"><input type="checkbox" name="apps" value="mh"><span>Ghost Media Hub</span></label>
+        </fieldset>
+        <label class="tick"><input type="checkbox" name="us_resident" value="yes" required aria-describedby="request-result"><span>I'm in the United States <span class="hint">The beta is open to people in the US, for now.</span></span></label>
+        </div>
+        <div class="rq-step rq-step2">
+        <p class="rq-only rq-step2-note">Two optional questions. They help us look after the beta.</p>
+        <label>How would you use Ghost Writer? <span class="hint">Optional.</span><textarea name="reason" maxlength="1000"></textarea></label>
+        <label>How did you hear about Ghost Writer? <span class="hint">Optional.</span>
+          <select name="heard">
+            <option value="">Choose one (optional)</option>
+            <option value="reddit">Reddit</option>
+            <option value="youtube">YouTube</option>
+            <option value="friend">A friend</option>
+            <option value="search">Search</option>
+            <option value="producthunt">Product Hunt</option>
+            <option value="hackernews">Hacker News</option>
+            <option value="other">Other</option>
+          </select></label>
+        </div>
+        <div class="trap" aria-hidden="true"><label>Leave this empty<input name="website" tabindex="-1" autocomplete="off"></label></div>
+        <div class="rq-buttons">
+          <button class="button rq-only rq-next" type="button">Continue</button>
+          <button class="button rq-send" type="submit">Request access</button>
+          <button class="button secondary rq-only rq-skip" type="button">Skip and send</button>
+        </div>
+        <p class="result" id="request-result" role="status" aria-live="polite"></p>
+        <p class="small-print">We use your name and email only to review your request, send your key, and tell you about your key or important changes to Ghost Writer. No marketing, never sold. <a href="/privacy.html">Privacy policy</a> &middot; <a href="/terms.html">Terms of use</a></p>
+      </form>
+      <div class="rq-done" hidden tabindex="-1">
+        <svg class="rq-env" viewBox="0 0 120 120" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle class="rq-ring" cx="60" cy="60" r="54"/><g class="rq-letter"><rect x="28" y="40" width="64" height="44" rx="6"/><path d="M28 44l32 22 32-22"/></g><path class="rq-tick" d="M78 30l6 6 12-12" stroke-width="3"/></svg>
+        <h3 class="rq-done-title">You're on the list</h3>
+        <p class="rq-done-for">Request received.</p>
+        <ol class="rq-timeline">
+          <li><b>Today</b>We read your request ourselves.</li>
+          <li><b>Within a few days</b>Your key arrives by email. Check your spam folder if you don't see it.</li>
+          <li><b>Then</b>Download Ghost Writer, enter your key, hold Ctrl+Win (Fn+Control on a Mac) and talk.</li>
+        </ol>
+      </div>
+      </div>
+</div>
+  </div>
+</dialog>
+
+<script src="/assets/site.a22971e43a.js" defer></script>
+<script src="/assets/logo.69c41a8c63.js" defer></script>
+<script src="/assets/stars.a0bbfb7dac.js" defer></script>
+<script src="/assets/scenes.9251fdd171.js" defer></script>
+<script src="/assets/request.4b66f7353a.js" defer></script>
+
+</body>
+</html>
