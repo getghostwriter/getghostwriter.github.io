@@ -1,0 +1,16 @@
+{
+ "app": "media-hub",
+ "kind": "update-manifest",
+ "platform": "mac",
+ "arch": "arm64",
+ "version": "1.0.0",
+ "issued": 1797298372,
+ "notes": "Ghost Media Hub for Mac: the first release (Apple silicon, macOS 14 or newer).",
+ "minimumSystem": "14.0",
+ "full": {
+  "url": "https://github.com/getghostwriter/ghost-media-hub/releases/download/mac-v1.0.0/Ghost-Media-Hub-1.0.0-mac-apple-silicon.zip",
+  "size": 318823005,
+  "sha256": "e02c712e0e35ed013e4a74ca14b8ab69f77f13b361cd892b7b30c6baba6815d6"
+ },
+ "signature": "t+uChFV7+PmhnVDHK8n/6Z7t9D7dFNta/+fI6PM/0QpdQ0h3k7Mmdmz3AK11n73H9zD7rXiH3WDPpRIuecZtAQ=="
+}
